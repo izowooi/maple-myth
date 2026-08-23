@@ -4,7 +4,7 @@
 
 - Swift, SwiftUI, Codable bundled content
 - bundle ID `com.izowooi.maplemyth`
-- deployment target iOS 26.4, iOS 26.5 SDK compile
+- deployment target iOS 26.4, Xcode가 선택한 generic iOS SDK
 - Firebase Swift Package는 local config가 있을 때만 bootstrap
 
 ## 목표 경로
@@ -23,18 +23,17 @@ ios/
 
 ```bash
 xcodebuild -list -project ios/maplemyth.xcodeproj
-mkdir -p /tmp/maplemyth-xcode/Build /tmp/maplemyth-xcode/Intermediates /tmp/maplemyth-xcode/Precompiled
-xcodebuild -project ios/maplemyth.xcodeproj -target maplemyth \
-  -configuration Debug -sdk iphonesimulator26.5 -arch arm64 \
-  CODE_SIGNING_ALLOWED=NO \
-  SYMROOT=/tmp/maplemyth-xcode/Build \
-  OBJROOT=/tmp/maplemyth-xcode/Intermediates \
-  SHARED_PRECOMPS_DIR=/tmp/maplemyth-xcode/Precompiled \
-  EXCLUDED_SOURCE_FILE_NAMES='*.xcassets' build
+xcodebuild -project ios/maplemyth.xcodeproj -scheme maplemyth -showdestinations
+xcodebuild build \
+  -project ios/maplemyth.xcodeproj \
+  -scheme maplemyth \
+  -configuration Debug \
+  -destination 'generic/platform=iOS Simulator' \
+  CODE_SIGNING_ALLOWED=NO
 ```
 
 `shared/app-assets/`는 Xcode file-system synchronized resource group으로 app target에 연결된다. `GoogleService-Info.plist`이 bundle에 있을 때만 Firebase를 초기화하고, 없으면 offline content는 그대로 실행한다.
 
 Bundled image loader는 view 크기와 display scale을 기준으로 ImageIO thumbnail을 생성하고 32MiB 이내 memory cache를 사용한다. Unit test target은 synthetic fixture뿐 아니라 shipping bundle의 JSON과 365개 image를 직접 검증한다.
 
-현재 Xcode 26.6의 Simulator SDK는 26.5인데 설치 runtime은 최대 26.4이므로 scheme runtime test와 `actool`은 runtime 판정 단계에서 막힌다. 위 명령은 이 환경에서 asset catalog만 제외하고 Swift source·Firebase package·JSON·365개 WebP resource packaging을 검증한다. 26.5 runtime을 설치한 후 `EXCLUDED_SOURCE_FILE_NAMES`를 제거해 icon을 포함한 full build와 unit/UI scheme test를 실행한다.
+Project와 shared scheme 및 일반 build는 특정 SDK 또는 Simulator runtime version을 pin하지 않는다. 최소 지원 호환성 test에서만 `-showdestinations`로 확인한 iOS 26.4.x destination을 명시하고, 최신 available Simulator 또는 physical device 검증은 별도로 실행한다. 현재 Xcode 26.6의 iOS 26.5 platform component를 복구한 뒤 iOS 26.6.1 iPhone 15 Plus에서 Debug build·sign·install·launch가 성공했고, 생성된 app의 `MinimumOSVersion`은 26.4다.

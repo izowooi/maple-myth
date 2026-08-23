@@ -26,8 +26,9 @@ python3 tools/validate_content.py --write-report
 
 - Swift Testing: 실제 shipping bundle 365개 invariant, Gregorian/leap-day resolver, story search, settings persistence
 - XCTest UI journey: 오늘 카드, swipe/date 이동, 설정, search/detail/favorite
-- Build gate: project/scheme 확인, app target·test target simulator source compile
-- 현재 deployment target과 설치 runtime이 다르면 compile 성공과 runtime test 미실행을 구분해 기록한다.
+- Build gate: project/scheme과 available destination 확인, AppIcon을 포함한 full scheme build, unit·UI test 결과
+- 최소 지원 호환성은 iOS 26.4.x Simulator에서 검증하고 최신 available OS 또는 physical device 검증은 별도로 실행한다.
+- Build·sign·install·launch와 unit·UI test 결과를 destination별로 구분하며, 실행되지 않은 test는 PASS로 기록하지 않는다.
 
 ## 수동 visual QA
 
@@ -45,6 +46,9 @@ python3 tools/validate_content.py --write-report
 - Android: unit test 19개 PASS, Compose journey test compile PASS, debug APK와 minified unsigned release APK PASS
 - Android lint: 0 errors. 남은 8 warnings는 API 36·Android Studio Otter 3 호환 범위로 고정한 toolchain/dependency의 newer-version 안내다.
 - Android package: debug/release 모두 최종 JSON SHA 일치, image 365개, secret-like filename 0개
-- iOS: app, unit-test, UI-test target의 simulator source build PASS. App bundle의 최종 JSON SHA와 image 365개 확인
-- iOS runtime: iOS 26.4 iPhone 17 Pro와 iPad mini에서 launch 및 light/dark layout을 수동 확인. 오늘 hero의 detail 진입 UI도 최종 build에서 확인
-- 제한: Android AVD가 없어 Compose journey는 device에서 실행하지 못했다. Xcode 26.6은 iOS 26.5 SDK를 사용하지만 설치 runtime은 최대 26.4라 scheme test destination 판정 전에 종료된다.
+- iOS package: app, unit-test, UI-test target의 simulator source build PASS. App bundle의 최종 JSON SHA와 image 365개 확인
+- iOS simulator launch: iOS 26.4 iPhone 17 Pro와 iPad mini에서 launch 및 light/dark layout을 수동 확인. 오늘 hero의 detail 진입 UI도 최종 build에서 확인
+- iOS scheme test: iOS 26.4.1 iPhone 17 Pro Simulator에서 19 executions, 0 failures PASS
+- iOS UI journey: 주요 journey 단일 test 1 PASS, 0 FAIL
+- iOS physical device: Xcode 26.6의 iOS 26.5 platform component 복구 후 iOS 26.6.1 iPhone 15 Plus에서 Debug build·sign·install·launch PASS. App의 `MinimumOSVersion`은 26.4
+- 제한: Android AVD가 없어 Compose journey는 device에서 실행하지 못했다.

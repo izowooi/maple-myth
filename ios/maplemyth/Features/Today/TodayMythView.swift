@@ -150,6 +150,7 @@ struct TodayMythView: View {
             BundledMythImage(assetName: figure.imageAsset, altText: figure.imageAltKo)
                 .frame(height: 380)
                 .clipped()
+                .accessibilityIdentifier("today.hero")
             LinearGradient(colors: [.clear, MaplePalette.navy.opacity(0.92)], startPoint: .center, endPoint: .bottom)
             HStack(alignment: .bottom, spacing: 12) {
                 VStack(alignment: .leading, spacing: 6) {
@@ -186,7 +187,6 @@ struct TodayMythView: View {
         .clipShape(RoundedRectangle(cornerRadius: 30, style: .continuous))
         .shadow(color: MaplePalette.navy.opacity(0.24), radius: 30, y: 16)
         .simultaneousGesture(daySwipeGesture)
-        .accessibilityIdentifier("today.hero")
     }
 
     private func story(for figure: MythFigure) -> some View {
