@@ -1,0 +1,36 @@
+# Local secrets and service configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+**/google-services.json
+**/GoogleService-Info.plist
+*.key
+*.pem
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.jks
+*.keystore
+**/Secrets.xcconfig
+id_rsa
+id_rsa.*
+
+# macOS and IDE user state
+.DS_Store
+**/.DS_Store
+android/.idea/
+**/xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# Local build configuration and outputs
+android/local.properties
+android/.gradle/
+android/**/build/
+ios/**/build/
+__pycache__/
+*.py[cod]
+tools/.cache/
+*.log

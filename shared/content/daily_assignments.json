@@ -1,0 +1,1468 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-23T05:58:32Z",
+  "calendar": "non-leap-year day-of-year",
+  "count": 365,
+  "assignments": [
+    {
+      "dayIndex": 1,
+      "characterId": "zeus"
+    },
+    {
+      "dayIndex": 2,
+      "characterId": "hera"
+    },
+    {
+      "dayIndex": 3,
+      "characterId": "poseidon"
+    },
+    {
+      "dayIndex": 4,
+      "characterId": "demeter"
+    },
+    {
+      "dayIndex": 5,
+      "characterId": "athena"
+    },
+    {
+      "dayIndex": 6,
+      "characterId": "apollo"
+    },
+    {
+      "dayIndex": 7,
+      "characterId": "artemis"
+    },
+    {
+      "dayIndex": 8,
+      "characterId": "ares"
+    },
+    {
+      "dayIndex": 9,
+      "characterId": "aphrodite"
+    },
+    {
+      "dayIndex": 10,
+      "characterId": "hephaestus"
+    },
+    {
+      "dayIndex": 11,
+      "characterId": "hermes"
+    },
+    {
+      "dayIndex": 12,
+      "characterId": "dionysus"
+    },
+    {
+      "dayIndex": 13,
+      "characterId": "hestia"
+    },
+    {
+      "dayIndex": 14,
+      "characterId": "hades"
+    },
+    {
+      "dayIndex": 15,
+      "characterId": "persephone"
+    },
+    {
+      "dayIndex": 16,
+      "characterId": "eros"
+    },
+    {
+      "dayIndex": 17,
+      "characterId": "hebe"
+    },
+    {
+      "dayIndex": 18,
+      "characterId": "iris"
+    },
+    {
+      "dayIndex": 19,
+      "characterId": "nike"
+    },
+    {
+      "dayIndex": 20,
+      "characterId": "pan"
+    },
+    {
+      "dayIndex": 21,
+      "characterId": "asclepius"
+    },
+    {
+      "dayIndex": 22,
+      "characterId": "hecate"
+    },
+    {
+      "dayIndex": 23,
+      "characterId": "helios"
+    },
+    {
+      "dayIndex": 24,
+      "characterId": "selene"
+    },
+    {
+      "dayIndex": 25,
+      "characterId": "eos"
+    },
+    {
+      "dayIndex": 26,
+      "characterId": "nemesis"
+    },
+    {
+      "dayIndex": 27,
+      "characterId": "tyche"
+    },
+    {
+      "dayIndex": 28,
+      "characterId": "hypnos"
+    },
+    {
+      "dayIndex": 29,
+      "characterId": "thanatos"
+    },
+    {
+      "dayIndex": 30,
+      "characterId": "morpheus"
+    },
+    {
+      "dayIndex": 31,
+      "characterId": "aeolus"
+    },
+    {
+      "dayIndex": 32,
+      "characterId": "amphitrite"
+    },
+    {
+      "dayIndex": 33,
+      "characterId": "triton"
+    },
+    {
+      "dayIndex": 34,
+      "characterId": "proteus"
+    },
+    {
+      "dayIndex": 35,
+      "characterId": "thetis"
+    },
+    {
+      "dayIndex": 36,
+      "characterId": "eris"
+    },
+    {
+      "dayIndex": 37,
+      "characterId": "harmonia"
+    },
+    {
+      "dayIndex": 38,
+      "characterId": "enyo"
+    },
+    {
+      "dayIndex": 39,
+      "characterId": "eileithyia"
+    },
+    {
+      "dayIndex": 40,
+      "characterId": "charon"
+    },
+    {
+      "dayIndex": 41,
+      "characterId": "chaos"
+    },
+    {
+      "dayIndex": 42,
+      "characterId": "gaia"
+    },
+    {
+      "dayIndex": 43,
+      "characterId": "uranus"
+    },
+    {
+      "dayIndex": 44,
+      "characterId": "nyx"
+    },
+    {
+      "dayIndex": 45,
+      "characterId": "erebus"
+    },
+    {
+      "dayIndex": 46,
+      "characterId": "aether"
+    },
+    {
+      "dayIndex": 47,
+      "characterId": "hemera"
+    },
+    {
+      "dayIndex": 48,
+      "characterId": "pontus"
+    },
+    {
+      "dayIndex": 49,
+      "characterId": "tartarus"
+    },
+    {
+      "dayIndex": 50,
+      "characterId": "ananke"
+    },
+    {
+      "dayIndex": 51,
+      "characterId": "chronos"
+    },
+    {
+      "dayIndex": 52,
+      "characterId": "phanes"
+    },
+    {
+      "dayIndex": 53,
+      "characterId": "thalassa"
+    },
+    {
+      "dayIndex": 54,
+      "characterId": "cronus"
+    },
+    {
+      "dayIndex": 55,
+      "characterId": "rhea"
+    },
+    {
+      "dayIndex": 56,
+      "characterId": "oceanus"
+    },
+    {
+      "dayIndex": 57,
+      "characterId": "tethys"
+    },
+    {
+      "dayIndex": 58,
+      "characterId": "hyperion"
+    },
+    {
+      "dayIndex": 59,
+      "characterId": "theia"
+    },
+    {
+      "dayIndex": 60,
+      "characterId": "coeus"
+    },
+    {
+      "dayIndex": 61,
+      "characterId": "phoebe"
+    },
+    {
+      "dayIndex": 62,
+      "characterId": "crius"
+    },
+    {
+      "dayIndex": 63,
+      "characterId": "mnemosyne"
+    },
+    {
+      "dayIndex": 64,
+      "characterId": "themis"
+    },
+    {
+      "dayIndex": 65,
+      "characterId": "iapetus"
+    },
+    {
+      "dayIndex": 66,
+      "characterId": "atlas"
+    },
+    {
+      "dayIndex": 67,
+      "characterId": "prometheus"
+    },
+    {
+      "dayIndex": 68,
+      "characterId": "epimetheus"
+    },
+    {
+      "dayIndex": 69,
+      "characterId": "typhon"
+    },
+    {
+      "dayIndex": 70,
+      "characterId": "leto"
+    },
+    {
+      "dayIndex": 71,
+      "characterId": "asteria"
+    },
+    {
+      "dayIndex": 72,
+      "characterId": "astraeus"
+    },
+    {
+      "dayIndex": 73,
+      "characterId": "pallas-the-titan"
+    },
+    {
+      "dayIndex": 74,
+      "characterId": "perses"
+    },
+    {
+      "dayIndex": 75,
+      "characterId": "echidna"
+    },
+    {
+      "dayIndex": 76,
+      "characterId": "metis"
+    },
+    {
+      "dayIndex": 77,
+      "characterId": "dione"
+    },
+    {
+      "dayIndex": 78,
+      "characterId": "eurynome"
+    },
+    {
+      "dayIndex": 79,
+      "characterId": "styx"
+    },
+    {
+      "dayIndex": 80,
+      "characterId": "eurylochus"
+    },
+    {
+      "dayIndex": 81,
+      "characterId": "theban-sphinx"
+    },
+    {
+      "dayIndex": 82,
+      "characterId": "castor"
+    },
+    {
+      "dayIndex": 83,
+      "characterId": "electra-the-oceanid"
+    },
+    {
+      "dayIndex": 84,
+      "characterId": "pleione"
+    },
+    {
+      "dayIndex": 85,
+      "characterId": "maia"
+    },
+    {
+      "dayIndex": 86,
+      "characterId": "taygete"
+    },
+    {
+      "dayIndex": 87,
+      "characterId": "alcyone"
+    },
+    {
+      "dayIndex": 88,
+      "characterId": "pollux"
+    },
+    {
+      "dayIndex": 89,
+      "characterId": "sterope"
+    },
+    {
+      "dayIndex": 90,
+      "characterId": "merope"
+    },
+    {
+      "dayIndex": 91,
+      "characterId": "achilles"
+    },
+    {
+      "dayIndex": 92,
+      "characterId": "hector"
+    },
+    {
+      "dayIndex": 93,
+      "characterId": "paris"
+    },
+    {
+      "dayIndex": 94,
+      "characterId": "helen"
+    },
+    {
+      "dayIndex": 95,
+      "characterId": "priam"
+    },
+    {
+      "dayIndex": 96,
+      "characterId": "hecuba"
+    },
+    {
+      "dayIndex": 97,
+      "characterId": "andromache"
+    },
+    {
+      "dayIndex": 98,
+      "characterId": "cassandra"
+    },
+    {
+      "dayIndex": 99,
+      "characterId": "agamemnon"
+    },
+    {
+      "dayIndex": 100,
+      "characterId": "menelaus"
+    },
+    {
+      "dayIndex": 101,
+      "characterId": "patroclus"
+    },
+    {
+      "dayIndex": 102,
+      "characterId": "ajax-the-great"
+    },
+    {
+      "dayIndex": 103,
+      "characterId": "ajax-the-lesser"
+    },
+    {
+      "dayIndex": 104,
+      "characterId": "odysseus"
+    },
+    {
+      "dayIndex": 105,
+      "characterId": "diomedes"
+    },
+    {
+      "dayIndex": 106,
+      "characterId": "nestor"
+    },
+    {
+      "dayIndex": 107,
+      "characterId": "aeneas"
+    },
+    {
+      "dayIndex": 108,
+      "characterId": "sarpedon"
+    },
+    {
+      "dayIndex": 109,
+      "characterId": "glaucus"
+    },
+    {
+      "dayIndex": 110,
+      "characterId": "briseis"
+    },
+    {
+      "dayIndex": 111,
+      "characterId": "chryseis"
+    },
+    {
+      "dayIndex": 112,
+      "characterId": "calchas"
+    },
+    {
+      "dayIndex": 113,
+      "characterId": "sinon"
+    },
+    {
+      "dayIndex": 114,
+      "characterId": "laocoon"
+    },
+    {
+      "dayIndex": 115,
+      "characterId": "antenor"
+    },
+    {
+      "dayIndex": 116,
+      "characterId": "deiphobus"
+    },
+    {
+      "dayIndex": 117,
+      "characterId": "troilus"
+    },
+    {
+      "dayIndex": 118,
+      "characterId": "polyxena"
+    },
+    {
+      "dayIndex": 119,
+      "characterId": "neoptolemus"
+    },
+    {
+      "dayIndex": 120,
+      "characterId": "philoctetes"
+    },
+    {
+      "dayIndex": 121,
+      "characterId": "penthesilea"
+    },
+    {
+      "dayIndex": 122,
+      "characterId": "memnon"
+    },
+    {
+      "dayIndex": 123,
+      "characterId": "idomeneus"
+    },
+    {
+      "dayIndex": 124,
+      "characterId": "teucer"
+    },
+    {
+      "dayIndex": 125,
+      "characterId": "penelope"
+    },
+    {
+      "dayIndex": 126,
+      "characterId": "telemachus"
+    },
+    {
+      "dayIndex": 127,
+      "characterId": "laertes"
+    },
+    {
+      "dayIndex": 128,
+      "characterId": "eurycleia"
+    },
+    {
+      "dayIndex": 129,
+      "characterId": "mentor"
+    },
+    {
+      "dayIndex": 130,
+      "characterId": "polyphemus"
+    },
+    {
+      "dayIndex": 131,
+      "characterId": "circe"
+    },
+    {
+      "dayIndex": 132,
+      "characterId": "calypso"
+    },
+    {
+      "dayIndex": 133,
+      "characterId": "nausicaa"
+    },
+    {
+      "dayIndex": 134,
+      "characterId": "alcinous"
+    },
+    {
+      "dayIndex": 135,
+      "characterId": "arete"
+    },
+    {
+      "dayIndex": 136,
+      "characterId": "tiresias"
+    },
+    {
+      "dayIndex": 137,
+      "characterId": "scylla"
+    },
+    {
+      "dayIndex": 138,
+      "characterId": "charybdis"
+    },
+    {
+      "dayIndex": 139,
+      "characterId": "parthenope"
+    },
+    {
+      "dayIndex": 140,
+      "characterId": "antinous"
+    },
+    {
+      "dayIndex": 141,
+      "characterId": "eurymachus"
+    },
+    {
+      "dayIndex": 142,
+      "characterId": "eumaeus"
+    },
+    {
+      "dayIndex": 143,
+      "characterId": "melanthius"
+    },
+    {
+      "dayIndex": 144,
+      "characterId": "elpenor"
+    },
+    {
+      "dayIndex": 145,
+      "characterId": "demodocus"
+    },
+    {
+      "dayIndex": 146,
+      "characterId": "heracles"
+    },
+    {
+      "dayIndex": 147,
+      "characterId": "alcmene"
+    },
+    {
+      "dayIndex": 148,
+      "characterId": "amphitryon"
+    },
+    {
+      "dayIndex": 149,
+      "characterId": "iphicles"
+    },
+    {
+      "dayIndex": 150,
+      "characterId": "megara"
+    },
+    {
+      "dayIndex": 151,
+      "characterId": "deianira"
+    },
+    {
+      "dayIndex": 152,
+      "characterId": "hyllus"
+    },
+    {
+      "dayIndex": 153,
+      "characterId": "iolaus"
+    },
+    {
+      "dayIndex": 154,
+      "characterId": "eurystheus"
+    },
+    {
+      "dayIndex": 155,
+      "characterId": "omphale"
+    },
+    {
+      "dayIndex": 156,
+      "characterId": "hylas"
+    },
+    {
+      "dayIndex": 157,
+      "characterId": "antaeus"
+    },
+    {
+      "dayIndex": 158,
+      "characterId": "busiris"
+    },
+    {
+      "dayIndex": 159,
+      "characterId": "cacus"
+    },
+    {
+      "dayIndex": 160,
+      "characterId": "nessus"
+    },
+    {
+      "dayIndex": 161,
+      "characterId": "nemean-lion"
+    },
+    {
+      "dayIndex": 162,
+      "characterId": "lernaean-hydra"
+    },
+    {
+      "dayIndex": 163,
+      "characterId": "ceryneian-hind"
+    },
+    {
+      "dayIndex": 164,
+      "characterId": "erymanthian-boar"
+    },
+    {
+      "dayIndex": 165,
+      "characterId": "augeas"
+    },
+    {
+      "dayIndex": 166,
+      "characterId": "cretan-bull"
+    },
+    {
+      "dayIndex": 167,
+      "characterId": "diomedes-of-thrace"
+    },
+    {
+      "dayIndex": 168,
+      "characterId": "geryon"
+    },
+    {
+      "dayIndex": 169,
+      "characterId": "orthrus"
+    },
+    {
+      "dayIndex": 170,
+      "characterId": "ladon"
+    },
+    {
+      "dayIndex": 171,
+      "characterId": "cerberus"
+    },
+    {
+      "dayIndex": 172,
+      "characterId": "hippolyta"
+    },
+    {
+      "dayIndex": 173,
+      "characterId": "lichas"
+    },
+    {
+      "dayIndex": 174,
+      "characterId": "telephus"
+    },
+    {
+      "dayIndex": 175,
+      "characterId": "tlepolemus"
+    },
+    {
+      "dayIndex": 176,
+      "characterId": "chiron"
+    },
+    {
+      "dayIndex": 177,
+      "characterId": "pholus"
+    },
+    {
+      "dayIndex": 178,
+      "characterId": "argos"
+    },
+    {
+      "dayIndex": 179,
+      "characterId": "admetus"
+    },
+    {
+      "dayIndex": 180,
+      "characterId": "alcestis"
+    },
+    {
+      "dayIndex": 181,
+      "characterId": "achelous"
+    },
+    {
+      "dayIndex": 182,
+      "characterId": "abderus"
+    },
+    {
+      "dayIndex": 183,
+      "characterId": "eurytus-of-oechalia"
+    },
+    {
+      "dayIndex": 184,
+      "characterId": "iole"
+    },
+    {
+      "dayIndex": 185,
+      "characterId": "linus"
+    },
+    {
+      "dayIndex": 186,
+      "characterId": "perseus"
+    },
+    {
+      "dayIndex": 187,
+      "characterId": "danae"
+    },
+    {
+      "dayIndex": 188,
+      "characterId": "acrisius"
+    },
+    {
+      "dayIndex": 189,
+      "characterId": "polydectes"
+    },
+    {
+      "dayIndex": 190,
+      "characterId": "nereus"
+    },
+    {
+      "dayIndex": 191,
+      "characterId": "medusa"
+    },
+    {
+      "dayIndex": 192,
+      "characterId": "danaus"
+    },
+    {
+      "dayIndex": 193,
+      "characterId": "hypermnestra"
+    },
+    {
+      "dayIndex": 194,
+      "characterId": "proetus"
+    },
+    {
+      "dayIndex": 195,
+      "characterId": "phineus-of-aethiopia"
+    },
+    {
+      "dayIndex": 196,
+      "characterId": "megapenthes"
+    },
+    {
+      "dayIndex": 197,
+      "characterId": "ceto"
+    },
+    {
+      "dayIndex": 198,
+      "characterId": "phorcys"
+    },
+    {
+      "dayIndex": 199,
+      "characterId": "andromeda"
+    },
+    {
+      "dayIndex": 200,
+      "characterId": "cassiopeia"
+    },
+    {
+      "dayIndex": 201,
+      "characterId": "cepheus"
+    },
+    {
+      "dayIndex": 202,
+      "characterId": "pegasus"
+    },
+    {
+      "dayIndex": 203,
+      "characterId": "chrysaor"
+    },
+    {
+      "dayIndex": 204,
+      "characterId": "astyanax"
+    },
+    {
+      "dayIndex": 205,
+      "characterId": "electryon"
+    },
+    {
+      "dayIndex": 206,
+      "characterId": "theseus"
+    },
+    {
+      "dayIndex": 207,
+      "characterId": "aegeus"
+    },
+    {
+      "dayIndex": 208,
+      "characterId": "aethra"
+    },
+    {
+      "dayIndex": 209,
+      "characterId": "pittheus"
+    },
+    {
+      "dayIndex": 210,
+      "characterId": "minotaur"
+    },
+    {
+      "dayIndex": 211,
+      "characterId": "ariadne"
+    },
+    {
+      "dayIndex": 212,
+      "characterId": "phaedra"
+    },
+    {
+      "dayIndex": 213,
+      "characterId": "pirithous"
+    },
+    {
+      "dayIndex": 214,
+      "characterId": "procrustes"
+    },
+    {
+      "dayIndex": 215,
+      "characterId": "sinis"
+    },
+    {
+      "dayIndex": 216,
+      "characterId": "sciron"
+    },
+    {
+      "dayIndex": 217,
+      "characterId": "numitor"
+    },
+    {
+      "dayIndex": 218,
+      "characterId": "periphetes"
+    },
+    {
+      "dayIndex": 219,
+      "characterId": "crommyonian-sow"
+    },
+    {
+      "dayIndex": 220,
+      "characterId": "cocalus"
+    },
+    {
+      "dayIndex": 221,
+      "characterId": "antiope"
+    },
+    {
+      "dayIndex": 222,
+      "characterId": "acamas"
+    },
+    {
+      "dayIndex": 223,
+      "characterId": "demophon"
+    },
+    {
+      "dayIndex": 224,
+      "characterId": "hippolytus"
+    },
+    {
+      "dayIndex": 225,
+      "characterId": "perigune"
+    },
+    {
+      "dayIndex": 226,
+      "characterId": "hecale"
+    },
+    {
+      "dayIndex": 227,
+      "characterId": "lycomedes-of-scyros"
+    },
+    {
+      "dayIndex": 228,
+      "characterId": "minos"
+    },
+    {
+      "dayIndex": 229,
+      "characterId": "pasiphae"
+    },
+    {
+      "dayIndex": 230,
+      "characterId": "daedalus"
+    },
+    {
+      "dayIndex": 231,
+      "characterId": "jason"
+    },
+    {
+      "dayIndex": 232,
+      "characterId": "medea"
+    },
+    {
+      "dayIndex": 233,
+      "characterId": "aeson"
+    },
+    {
+      "dayIndex": 234,
+      "characterId": "pelias"
+    },
+    {
+      "dayIndex": 235,
+      "characterId": "helenus"
+    },
+    {
+      "dayIndex": 236,
+      "characterId": "tyro"
+    },
+    {
+      "dayIndex": 237,
+      "characterId": "pheres"
+    },
+    {
+      "dayIndex": 238,
+      "characterId": "amythaon"
+    },
+    {
+      "dayIndex": 239,
+      "characterId": "phrixus"
+    },
+    {
+      "dayIndex": 240,
+      "characterId": "helle"
+    },
+    {
+      "dayIndex": 241,
+      "characterId": "aeetes"
+    },
+    {
+      "dayIndex": 242,
+      "characterId": "chalciope"
+    },
+    {
+      "dayIndex": 243,
+      "characterId": "absyrtus"
+    },
+    {
+      "dayIndex": 244,
+      "characterId": "idas"
+    },
+    {
+      "dayIndex": 245,
+      "characterId": "lynceus"
+    },
+    {
+      "dayIndex": 246,
+      "characterId": "erginus-the-argonaut"
+    },
+    {
+      "dayIndex": 247,
+      "characterId": "iphitus-of-oechalia"
+    },
+    {
+      "dayIndex": 248,
+      "characterId": "orpheus"
+    },
+    {
+      "dayIndex": 249,
+      "characterId": "eurydice"
+    },
+    {
+      "dayIndex": 250,
+      "characterId": "ascalaphus"
+    },
+    {
+      "dayIndex": 251,
+      "characterId": "ialmenus"
+    },
+    {
+      "dayIndex": 252,
+      "characterId": "euphemus"
+    },
+    {
+      "dayIndex": 253,
+      "characterId": "mopsus"
+    },
+    {
+      "dayIndex": 254,
+      "characterId": "tiphys"
+    },
+    {
+      "dayIndex": 255,
+      "characterId": "argus-the-argonaut"
+    },
+    {
+      "dayIndex": 256,
+      "characterId": "ancaeus"
+    },
+    {
+      "dayIndex": 257,
+      "characterId": "meleager"
+    },
+    {
+      "dayIndex": 258,
+      "characterId": "atalanta"
+    },
+    {
+      "dayIndex": 259,
+      "characterId": "peleus"
+    },
+    {
+      "dayIndex": 260,
+      "characterId": "telamon"
+    },
+    {
+      "dayIndex": 261,
+      "characterId": "oileus"
+    },
+    {
+      "dayIndex": 262,
+      "characterId": "ascanius"
+    },
+    {
+      "dayIndex": 263,
+      "characterId": "caeneus"
+    },
+    {
+      "dayIndex": 264,
+      "characterId": "acastus"
+    },
+    {
+      "dayIndex": 265,
+      "characterId": "amycus"
+    },
+    {
+      "dayIndex": 266,
+      "characterId": "talos"
+    },
+    {
+      "dayIndex": 267,
+      "characterId": "creusa"
+    },
+    {
+      "dayIndex": 268,
+      "characterId": "bellona"
+    },
+    {
+      "dayIndex": 269,
+      "characterId": "ocypete"
+    },
+    {
+      "dayIndex": 270,
+      "characterId": "phineus"
+    },
+    {
+      "dayIndex": 271,
+      "characterId": "oedipus"
+    },
+    {
+      "dayIndex": 272,
+      "characterId": "jocasta"
+    },
+    {
+      "dayIndex": 273,
+      "characterId": "laius"
+    },
+    {
+      "dayIndex": 274,
+      "characterId": "creon"
+    },
+    {
+      "dayIndex": 275,
+      "characterId": "antigone"
+    },
+    {
+      "dayIndex": 276,
+      "characterId": "ismene"
+    },
+    {
+      "dayIndex": 277,
+      "characterId": "eteocles"
+    },
+    {
+      "dayIndex": 278,
+      "characterId": "polynices"
+    },
+    {
+      "dayIndex": 279,
+      "characterId": "haemon"
+    },
+    {
+      "dayIndex": 280,
+      "characterId": "cadmus"
+    },
+    {
+      "dayIndex": 281,
+      "characterId": "europa"
+    },
+    {
+      "dayIndex": 282,
+      "characterId": "semele"
+    },
+    {
+      "dayIndex": 283,
+      "characterId": "actaeon"
+    },
+    {
+      "dayIndex": 284,
+      "characterId": "pentheus"
+    },
+    {
+      "dayIndex": 285,
+      "characterId": "ino"
+    },
+    {
+      "dayIndex": 286,
+      "characterId": "athamas"
+    },
+    {
+      "dayIndex": 287,
+      "characterId": "agave"
+    },
+    {
+      "dayIndex": 288,
+      "characterId": "polydorus-of-thebes"
+    },
+    {
+      "dayIndex": 289,
+      "characterId": "labdacus"
+    },
+    {
+      "dayIndex": 290,
+      "characterId": "amphion"
+    },
+    {
+      "dayIndex": 291,
+      "characterId": "amulius"
+    },
+    {
+      "dayIndex": 292,
+      "characterId": "niobe"
+    },
+    {
+      "dayIndex": 293,
+      "characterId": "capaneus"
+    },
+    {
+      "dayIndex": 294,
+      "characterId": "amphiaraus"
+    },
+    {
+      "dayIndex": 295,
+      "characterId": "adrastus"
+    },
+    {
+      "dayIndex": 296,
+      "characterId": "tydeus"
+    },
+    {
+      "dayIndex": 297,
+      "characterId": "hippomedon"
+    },
+    {
+      "dayIndex": 298,
+      "characterId": "parthenopaeus"
+    },
+    {
+      "dayIndex": 299,
+      "characterId": "eriphyle"
+    },
+    {
+      "dayIndex": 300,
+      "characterId": "hersilia"
+    },
+    {
+      "dayIndex": 301,
+      "characterId": "atreus"
+    },
+    {
+      "dayIndex": 302,
+      "characterId": "thyestes"
+    },
+    {
+      "dayIndex": 303,
+      "characterId": "tantalus"
+    },
+    {
+      "dayIndex": 304,
+      "characterId": "pelops"
+    },
+    {
+      "dayIndex": 305,
+      "characterId": "hippodamia"
+    },
+    {
+      "dayIndex": 306,
+      "characterId": "oenomaus"
+    },
+    {
+      "dayIndex": 307,
+      "characterId": "clytemnestra"
+    },
+    {
+      "dayIndex": 308,
+      "characterId": "aegisthus"
+    },
+    {
+      "dayIndex": 309,
+      "characterId": "orestes"
+    },
+    {
+      "dayIndex": 310,
+      "characterId": "electra-of-mycenae"
+    },
+    {
+      "dayIndex": 311,
+      "characterId": "iphigenia"
+    },
+    {
+      "dayIndex": 312,
+      "characterId": "pylades"
+    },
+    {
+      "dayIndex": 313,
+      "characterId": "tyndareus"
+    },
+    {
+      "dayIndex": 314,
+      "characterId": "hermione"
+    },
+    {
+      "dayIndex": 315,
+      "characterId": "aerope"
+    },
+    {
+      "dayIndex": 316,
+      "characterId": "icarus"
+    },
+    {
+      "dayIndex": 317,
+      "characterId": "narcissus"
+    },
+    {
+      "dayIndex": 318,
+      "characterId": "echo"
+    },
+    {
+      "dayIndex": 319,
+      "characterId": "midas"
+    },
+    {
+      "dayIndex": 320,
+      "characterId": "pygmalion"
+    },
+    {
+      "dayIndex": 321,
+      "characterId": "galatea"
+    },
+    {
+      "dayIndex": 322,
+      "characterId": "arachne"
+    },
+    {
+      "dayIndex": 323,
+      "characterId": "sisyphus"
+    },
+    {
+      "dayIndex": 324,
+      "characterId": "ixion"
+    },
+    {
+      "dayIndex": 325,
+      "characterId": "bellerophon"
+    },
+    {
+      "dayIndex": 326,
+      "characterId": "chimera"
+    },
+    {
+      "dayIndex": 327,
+      "characterId": "pandora"
+    },
+    {
+      "dayIndex": 328,
+      "characterId": "deucalion"
+    },
+    {
+      "dayIndex": 329,
+      "characterId": "pyrrha"
+    },
+    {
+      "dayIndex": 330,
+      "characterId": "phaethon"
+    },
+    {
+      "dayIndex": 331,
+      "characterId": "marsyas"
+    },
+    {
+      "dayIndex": 332,
+      "characterId": "adonis"
+    },
+    {
+      "dayIndex": 333,
+      "characterId": "endymion"
+    },
+    {
+      "dayIndex": 334,
+      "characterId": "orion"
+    },
+    {
+      "dayIndex": 335,
+      "characterId": "ganymede"
+    },
+    {
+      "dayIndex": 336,
+      "characterId": "leda"
+    },
+    {
+      "dayIndex": 337,
+      "characterId": "io"
+    },
+    {
+      "dayIndex": 338,
+      "characterId": "callisto"
+    },
+    {
+      "dayIndex": 339,
+      "characterId": "daphne"
+    },
+    {
+      "dayIndex": 340,
+      "characterId": "hyacinth"
+    },
+    {
+      "dayIndex": 341,
+      "characterId": "psyche"
+    },
+    {
+      "dayIndex": 342,
+      "characterId": "alecto"
+    },
+    {
+      "dayIndex": 343,
+      "characterId": "megaera"
+    },
+    {
+      "dayIndex": 344,
+      "characterId": "tisiphone"
+    },
+    {
+      "dayIndex": 345,
+      "characterId": "clotho"
+    },
+    {
+      "dayIndex": 346,
+      "characterId": "lachesis"
+    },
+    {
+      "dayIndex": 347,
+      "characterId": "atropos"
+    },
+    {
+      "dayIndex": 348,
+      "characterId": "calliope"
+    },
+    {
+      "dayIndex": 349,
+      "characterId": "melpomene"
+    },
+    {
+      "dayIndex": 350,
+      "characterId": "terpsichore"
+    },
+    {
+      "dayIndex": 351,
+      "characterId": "thalia-the-muse"
+    },
+    {
+      "dayIndex": 352,
+      "characterId": "janus"
+    },
+    {
+      "dayIndex": 353,
+      "characterId": "quirinus"
+    },
+    {
+      "dayIndex": 354,
+      "characterId": "romulus"
+    },
+    {
+      "dayIndex": 355,
+      "characterId": "remus"
+    },
+    {
+      "dayIndex": 356,
+      "characterId": "rhea-silvia"
+    },
+    {
+      "dayIndex": 357,
+      "characterId": "evander"
+    },
+    {
+      "dayIndex": 358,
+      "characterId": "turnus"
+    },
+    {
+      "dayIndex": 359,
+      "characterId": "lavinia"
+    },
+    {
+      "dayIndex": 360,
+      "characterId": "latinus"
+    },
+    {
+      "dayIndex": 361,
+      "characterId": "amata"
+    },
+    {
+      "dayIndex": 362,
+      "characterId": "camilla"
+    },
+    {
+      "dayIndex": 363,
+      "characterId": "pallas-of-arcadia"
+    },
+    {
+      "dayIndex": 364,
+      "characterId": "dido"
+    },
+    {
+      "dayIndex": 365,
+      "characterId": "anchises"
+    }
+  ]
+}

@@ -1,0 +1,5609 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-23T05:58:32Z",
+  "contentStatus": "curated-research-roster",
+  "targetCount": 365,
+  "selectionPolicy": {
+    "mandatoryFirst": true,
+    "preferIndividuals": true,
+    "excludeModernCopyrightCharacters": true,
+    "wikidataCandidateClasses": [
+      "Q22988604",
+      "Q22989102",
+      "Q11688446"
+    ],
+    "candidateOrdering": "descending sitelink count, then QID",
+    "imageFailurePolicy": "retain curated person; use clearly tagged related artwork or a duplicate scene only after unique direct/search candidates fail"
+  },
+  "sourcePolicy": {
+    "wikidata": "https://www.wikidata.org/w/api.php",
+    "wikidataSparql": "https://query.wikidata.org/sparql",
+    "englishWikipedia": "https://en.wikipedia.org/w/api.php",
+    "koreanWikipedia": "https://ko.wikipedia.org/w/api.php",
+    "commons": "https://commons.wikimedia.org/w/api.php",
+    "allowedHosts": [
+      "www.wikidata.org",
+      "query.wikidata.org",
+      "en.wikipedia.org",
+      "ko.wikipedia.org",
+      "commons.wikimedia.org",
+      "upload.wikimedia.org"
+    ]
+  },
+  "characters": [
+    {
+      "qid": "Q34201",
+      "titleEn": "Zeus",
+      "nameKo": "제우스",
+      "nameEn": "Zeus",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalent: Jupiter.",
+      "resolvedTitleEn": "Zeus",
+      "seedQid": "Q34201",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q38012",
+      "titleEn": "Hera",
+      "nameKo": "헤라",
+      "nameEn": "Hera",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalent: Juno.",
+      "resolvedTitleEn": "Hera",
+      "seedQid": "Q38012",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q41127",
+      "titleEn": "Poseidon",
+      "nameKo": "포세이돈",
+      "nameEn": "Poseidon",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalent: Neptune.",
+      "resolvedTitleEn": "Poseidon",
+      "seedQid": "Q41127",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q40730",
+      "titleEn": "Demeter",
+      "nameKo": "데메테르",
+      "nameEn": "Demeter",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalent: Ceres.",
+      "resolvedTitleEn": "Demeter",
+      "seedQid": "Q40730",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q37122",
+      "titleEn": "Athena",
+      "nameKo": "아테나",
+      "nameEn": "Athena",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalent: Minerva.",
+      "resolvedTitleEn": "Athena",
+      "seedQid": "Q37122",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q37340",
+      "titleEn": "Apollo",
+      "nameKo": "아폴론",
+      "nameEn": "Apollo",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman name: Apollo.",
+      "resolvedTitleEn": "Apollo",
+      "seedQid": "Q37340",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q39503",
+      "titleEn": "Artemis",
+      "nameKo": "아르테미스",
+      "nameEn": "Artemis",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalent: Diana.",
+      "resolvedTitleEn": "Artemis",
+      "seedQid": "Q39503",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q40901",
+      "titleEn": "Ares",
+      "nameKo": "아레스",
+      "nameEn": "Ares",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalent: Mars.",
+      "resolvedTitleEn": "Ares",
+      "seedQid": "Q40901",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q35500",
+      "titleEn": "Aphrodite",
+      "nameKo": "아프로디테",
+      "nameEn": "Aphrodite",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalent: Venus.",
+      "resolvedTitleEn": "Aphrodite",
+      "seedQid": "Q35500",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q44384",
+      "titleEn": "Hephaestus",
+      "nameKo": "헤파이스토스",
+      "nameEn": "Hephaestus",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalent: Vulcan.",
+      "resolvedTitleEn": "Hephaestus",
+      "seedQid": "Q44384",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q41484",
+      "titleEn": "Hermes",
+      "nameKo": "헤르메스",
+      "nameEn": "Hermes",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents",
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Mandatory Odyssey figure. Roman equivalent: Mercury.",
+      "resolvedTitleEn": "Hermes",
+      "seedQid": "Q41484",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q41680",
+      "titleEn": "Dionysus",
+      "nameKo": "디오니소스",
+      "nameEn": "Dionysus",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalents: Bacchus and Liber.",
+      "resolvedTitleEn": "Dionysus",
+      "seedQid": "Q41680",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q41419",
+      "titleEn": "Hestia",
+      "nameKo": "헤스티아",
+      "nameEn": "Hestia",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "olympians",
+        "roman-equivalents"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalent: Vesta.",
+      "resolvedTitleEn": "Hestia",
+      "seedQid": "Q41419",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q41410",
+      "titleEn": "Hades",
+      "nameKo": "하데스",
+      "nameEn": "Hades",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "underworld",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalents: Pluto and Dis Pater.",
+      "resolvedTitleEn": "Hades",
+      "seedQid": "Q41410",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q45967",
+      "titleEn": "Persephone",
+      "nameKo": "페르세포네",
+      "nameEn": "Persephone",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "underworld",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman equivalent: Proserpina.",
+      "resolvedTitleEn": "Persephone",
+      "seedQid": "Q45967",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q121973",
+      "titleEn": "Eros",
+      "nameKo": "에로스",
+      "nameEn": "Eros",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Roman equivalent: Cupid.",
+      "resolvedTitleEn": "Eros",
+      "seedQid": "Q121973",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131125",
+      "titleEn": "Hebe (mythology)",
+      "nameKo": "헤베",
+      "nameEn": "Hebe",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Roman equivalent: Juventas.",
+      "resolvedTitleEn": "Hebe (mythology)",
+      "seedQid": "Q131125",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q184570",
+      "titleEn": "Iris (mythology)",
+      "nameKo": "이리스",
+      "nameEn": "Iris",
+      "category": "deity",
+      "storyTags": [
+        "major-deities"
+      ],
+      "mandatory": false,
+      "notes": "Divine messenger and rainbow goddess.",
+      "resolvedTitleEn": "Iris (mythology)",
+      "seedQid": "Q184570",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q165023",
+      "titleEn": "Nike (mythology)",
+      "nameKo": "니케",
+      "nameEn": "Nike",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Roman equivalent: Victoria.",
+      "resolvedTitleEn": "Nike (mythology)",
+      "seedQid": "Q165023",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q132582",
+      "titleEn": "Pan (god)",
+      "nameKo": "판",
+      "nameEn": "Pan",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Often compared with the Roman Faunus.",
+      "resolvedTitleEn": "Pan (god)",
+      "seedQid": "Q132582",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q83223",
+      "titleEn": "Asclepius",
+      "nameKo": "아스클레피오스",
+      "nameEn": "Asclepius",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Roman name: Aesculapius.",
+      "resolvedTitleEn": "Asclepius",
+      "seedQid": "Q83223",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131575",
+      "titleEn": "Hecate",
+      "nameKo": "헤카테",
+      "nameEn": "Hecate",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Roman counterpart/title: Trivia.",
+      "resolvedTitleEn": "Hecate",
+      "seedQid": "Q131575",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q134270",
+      "titleEn": "Helios",
+      "nameKo": "헬리오스",
+      "nameEn": "Helios",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Roman counterpart: Sol.",
+      "resolvedTitleEn": "Helios",
+      "seedQid": "Q134270",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131585",
+      "titleEn": "Selene",
+      "nameKo": "셀레네",
+      "nameEn": "Selene",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Roman counterpart: Luna.",
+      "resolvedTitleEn": "Selene",
+      "seedQid": "Q131585",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q178417",
+      "titleEn": "Eos",
+      "nameKo": "에오스",
+      "nameEn": "Eos",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Roman counterpart: Aurora.",
+      "resolvedTitleEn": "Eos",
+      "seedQid": "Q178417",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q185747",
+      "titleEn": "Nemesis",
+      "nameKo": "네메시스",
+      "nameEn": "Nemesis",
+      "category": "deity",
+      "storyTags": [
+        "major-deities"
+      ],
+      "mandatory": false,
+      "notes": "Divine personification of retribution.",
+      "resolvedTitleEn": "Nemesis",
+      "seedQid": "Q185747",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q213440",
+      "titleEn": "Tyche",
+      "nameKo": "티케",
+      "nameEn": "Tyche",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Roman equivalent: Fortuna.",
+      "resolvedTitleEn": "Tyche",
+      "seedQid": "Q213440",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q189347",
+      "titleEn": "Hypnos",
+      "nameKo": "힙노스",
+      "nameEn": "Hypnos",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Roman equivalent: Somnus.",
+      "resolvedTitleEn": "Hypnos",
+      "seedQid": "Q189347",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q199647",
+      "titleEn": "Thanatos",
+      "nameKo": "타나토스",
+      "nameEn": "Thanatos",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Roman equivalent: Mors.",
+      "resolvedTitleEn": "Thanatos",
+      "seedQid": "Q199647",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q194012",
+      "titleEn": "Morpheus",
+      "nameKo": "모르페우스",
+      "nameEn": "Morpheus",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Dream deity familiar from later art and media.",
+      "resolvedTitleEn": "Morpheus",
+      "seedQid": "Q194012",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q172549",
+      "titleEn": "Aeolus (son of Hippotes)",
+      "nameKo": "아이올로스",
+      "nameEn": "Aeolus",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "odyssey"
+      ],
+      "mandatory": true,
+      "notes": "Mandatory Odyssey keeper of the winds.",
+      "resolvedTitleEn": "Aeolus (son of Hippotes)",
+      "seedQid": "Q172549",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q180222",
+      "titleEn": "Amphitrite",
+      "nameKo": "암피트리테",
+      "nameEn": "Amphitrite",
+      "category": "deity",
+      "storyTags": [
+        "major-deities"
+      ],
+      "mandatory": false,
+      "notes": "Queen of the sea and wife of Poseidon.",
+      "resolvedTitleEn": "Amphitrite",
+      "seedQid": "Q180222",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q148030",
+      "titleEn": "Triton (mythology)",
+      "nameKo": "트리톤",
+      "nameEn": "Triton",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Sea god and herald of Poseidon.",
+      "resolvedTitleEn": "Triton (mythology)",
+      "seedQid": "Q148030",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q191481",
+      "titleEn": "Proteus",
+      "nameKo": "프로테우스",
+      "nameEn": "Proteus",
+      "category": "deity",
+      "storyTags": [
+        "major-deities"
+      ],
+      "mandatory": false,
+      "notes": "Shape-shifting prophetic sea god.",
+      "resolvedTitleEn": "Proteus",
+      "seedQid": "Q191481",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q184437",
+      "titleEn": "Thetis",
+      "nameKo": "테티스",
+      "nameEn": "Thetis",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "notes": "Sea goddess and mother of Achilles.",
+      "resolvedTitleEn": "Thetis",
+      "seedQid": "Q184437",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q140001",
+      "titleEn": "Eris (mythology)",
+      "nameKo": "에리스",
+      "nameEn": "Eris",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "trojan-war",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Roman equivalent: Discordia; her apple helps begin the Trojan War.",
+      "resolvedTitleEn": "Eris (mythology)",
+      "seedQid": "Q140001",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q978079",
+      "titleEn": "Harmonia",
+      "nameKo": "하르모니아",
+      "nameEn": "Harmonia",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "theban-cycle",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Roman equivalent: Concordia.",
+      "resolvedTitleEn": "Harmonia",
+      "seedQid": "Q978079",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q747657",
+      "titleEn": "Enyo",
+      "nameKo": "에니오",
+      "nameEn": "Enyo",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Often compared with the Roman Bellona.",
+      "resolvedTitleEn": "Enyo",
+      "seedQid": "Q747657",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q94066",
+      "titleEn": "Eileithyia",
+      "nameKo": "에일레이티이아",
+      "nameEn": "Eileithyia",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Goddess of childbirth; associated with Roman Lucina.",
+      "resolvedTitleEn": "Eileithyia",
+      "seedQid": "Q94066",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q6612",
+      "titleEn": "Charon",
+      "nameKo": "카론",
+      "nameEn": "Charon",
+      "category": "deity",
+      "storyTags": [
+        "underworld",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Ferryman of Hades and a major underworld figure.",
+      "resolvedTitleEn": "Charon",
+      "seedQid": "Q6612",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131090",
+      "titleEn": "Chaos (mythology)",
+      "nameKo": "카오스",
+      "nameEn": "Chaos",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial"
+      ],
+      "mandatory": false,
+      "sharedEnwikiPageQid": "Q17508277",
+      "sharedEnwikiTitle": "Chaos (cosmogony)",
+      "notes": "Individual primordial deity QID retained; English Wikipedia redirects to the substantive Chaos cosmogony article. Final copy must focus on the personified deity.",
+      "resolvedTitleEn": "Chaos (cosmogony)",
+      "seedQid": "Q131090",
+      "qidResolution": "curated-individual-qid-with-substantive-shared-enwiki-source"
+    },
+    {
+      "qid": "Q93172",
+      "titleEn": "Gaia",
+      "nameKo": "가이아",
+      "nameEn": "Gaia",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Primordial Earth; Roman counterpart: Terra.",
+      "resolvedTitleEn": "Gaia",
+      "seedQid": "Q93172",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q79999",
+      "titleEn": "Uranus (mythology)",
+      "nameKo": "우라노스",
+      "nameEn": "Uranus",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial",
+        "roman-equivalents"
+      ],
+      "mandatory": true,
+      "notes": "Primordial sky; Roman counterpart: Caelus.",
+      "resolvedTitleEn": "Uranus (mythology)",
+      "seedQid": "Q79999",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131203",
+      "titleEn": "Nyx",
+      "nameKo": "닉스",
+      "nameEn": "Nyx",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Primordial night; Roman counterpart: Nox.",
+      "resolvedTitleEn": "Nyx",
+      "seedQid": "Q131203",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131122",
+      "titleEn": "Erebus",
+      "nameKo": "에레보스",
+      "nameEn": "Erebus",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial"
+      ],
+      "mandatory": false,
+      "notes": "Primordial darkness.",
+      "resolvedTitleEn": "Erebus",
+      "seedQid": "Q131122",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q189175",
+      "titleEn": "Aether (mythology)",
+      "nameKo": "아이테르",
+      "nameEn": "Aether",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial"
+      ],
+      "mandatory": false,
+      "notes": "Primordial bright upper air.",
+      "resolvedTitleEn": "Aether (mythology)",
+      "seedQid": "Q189175",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q192107",
+      "titleEn": "Hemera",
+      "nameKo": "헤메라",
+      "nameEn": "Hemera",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial"
+      ],
+      "mandatory": false,
+      "notes": "Primordial day.",
+      "resolvedTitleEn": "Hemera",
+      "seedQid": "Q192107",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q190563",
+      "titleEn": "Pontus (mythology)",
+      "nameKo": "폰토스",
+      "nameEn": "Pontus",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial"
+      ],
+      "mandatory": false,
+      "notes": "Primordial sea.",
+      "resolvedTitleEn": "Pontus (mythology)",
+      "seedQid": "Q190563",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q101322",
+      "titleEn": "Tartarus",
+      "nameKo": "타르타로스",
+      "nameEn": "Tartarus",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial",
+        "underworld"
+      ],
+      "mandatory": false,
+      "notes": "Primordial abyss as well as a place.",
+      "resolvedTitleEn": "Tartarus",
+      "seedQid": "Q101322",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q332246",
+      "titleEn": "Ananke",
+      "nameKo": "아난케",
+      "nameEn": "Ananke",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial"
+      ],
+      "mandatory": false,
+      "notes": "Primordial necessity.",
+      "resolvedTitleEn": "Ananke",
+      "seedQid": "Q332246",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q272918",
+      "titleEn": "Chronos",
+      "nameKo": "크로노스(시간)",
+      "nameEn": "Chronos",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial"
+      ],
+      "mandatory": false,
+      "notes": "Primordial personification of time; distinct from Cronus.",
+      "resolvedTitleEn": "Chronos",
+      "seedQid": "Q272918",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1349003",
+      "titleEn": "Phanes",
+      "nameKo": "파네스",
+      "nameEn": "Phanes",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial"
+      ],
+      "mandatory": false,
+      "notes": "Orphic primordial creator deity.",
+      "resolvedTitleEn": "Phanes",
+      "seedQid": "Q1349003",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q659437",
+      "titleEn": "Thalassa",
+      "nameKo": "탈라사",
+      "nameEn": "Thalassa",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "primordial"
+      ],
+      "mandatory": false,
+      "notes": "Primordial personification of the sea.",
+      "resolvedTitleEn": "Thalassa",
+      "seedQid": "Q659437",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q44204",
+      "titleEn": "Cronus",
+      "nameKo": "크로노스(티탄)",
+      "nameEn": "Cronus",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Titan ruler; Roman equivalent: Saturn.",
+      "resolvedTitleEn": "Cronus",
+      "seedQid": "Q44204",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q108419",
+      "titleEn": "Rhea (mythology)",
+      "nameKo": "레아",
+      "nameEn": "Rhea",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans",
+        "roman-equivalents"
+      ],
+      "mandatory": true,
+      "notes": "Titan mother of the Olympians; Roman equivalent: Ops.",
+      "resolvedTitleEn": "Rhea (mythology)",
+      "seedQid": "Q108419",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q161419",
+      "titleEn": "Oceanus",
+      "nameKo": "오케아노스",
+      "nameEn": "Oceanus",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan of the world-encircling river.",
+      "resolvedTitleEn": "Oceanus",
+      "seedQid": "Q161419",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q184216",
+      "titleEn": "Tethys (mythology)",
+      "nameKo": "테티스(티탄)",
+      "nameEn": "Tethys",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan goddess, distinct from the sea nymph Thetis.",
+      "resolvedTitleEn": "Tethys (mythology)",
+      "seedQid": "Q184216",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q179209",
+      "titleEn": "Hyperion (Titan)",
+      "nameKo": "히페리온",
+      "nameEn": "Hyperion",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan of heavenly light.",
+      "resolvedTitleEn": "Hyperion (Titan)",
+      "seedQid": "Q179209",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q184232",
+      "titleEn": "Theia",
+      "nameKo": "테이아",
+      "nameEn": "Theia",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan goddess of sight and brilliance.",
+      "resolvedTitleEn": "Theia",
+      "seedQid": "Q184232",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q182837",
+      "titleEn": "Coeus",
+      "nameKo": "코이오스",
+      "nameEn": "Coeus",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan associated with inquiry and the heavenly axis.",
+      "resolvedTitleEn": "Coeus",
+      "seedQid": "Q182837",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q183281",
+      "titleEn": "Phoebe (Titaness)",
+      "nameKo": "포이베",
+      "nameEn": "Phoebe",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan goddess linked with prophecy.",
+      "resolvedTitleEn": "Phoebe (Titaness)",
+      "seedQid": "Q183281",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q192136",
+      "titleEn": "Crius",
+      "nameKo": "크리오스",
+      "nameEn": "Crius",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "One of the elder Titans.",
+      "resolvedTitleEn": "Crius",
+      "seedQid": "Q192136",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q102884",
+      "titleEn": "Mnemosyne",
+      "nameKo": "므네모시네",
+      "nameEn": "Mnemosyne",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan goddess of memory and mother of the Muses.",
+      "resolvedTitleEn": "Mnemosyne",
+      "seedQid": "Q102884",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q159168",
+      "titleEn": "Themis",
+      "nameKo": "테미스",
+      "nameEn": "Themis",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan goddess of divine law.",
+      "resolvedTitleEn": "Themis",
+      "seedQid": "Q159168",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q179543",
+      "titleEn": "Iapetus",
+      "nameKo": "이아페토스",
+      "nameEn": "Iapetus",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan father of Atlas and Prometheus.",
+      "resolvedTitleEn": "Iapetus",
+      "seedQid": "Q179543",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q130818",
+      "titleEn": "Atlas (mythology)",
+      "nameKo": "아틀라스",
+      "nameEn": "Atlas",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans",
+        "heracles-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Titan condemned to hold up the sky.",
+      "resolvedTitleEn": "Atlas (mythology)",
+      "seedQid": "Q130818",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q83160",
+      "titleEn": "Prometheus",
+      "nameKo": "프로메테우스",
+      "nameEn": "Prometheus",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Titan benefactor who gives fire to humanity.",
+      "resolvedTitleEn": "Prometheus",
+      "seedQid": "Q83160",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q41054",
+      "titleEn": "Epimetheus",
+      "nameKo": "에피메테우스",
+      "nameEn": "Epimetheus",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan brother of Prometheus and husband of Pandora.",
+      "resolvedTitleEn": "Epimetheus",
+      "seedQid": "Q41054",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q180237",
+      "titleEn": "Typhon",
+      "nameKo": "티폰",
+      "nameEn": "Typhon",
+      "category": "monster",
+      "storyTags": [
+        "origins-and-titans",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Deadly storm monster and enemy of Zeus.",
+      "resolvedTitleEn": "Typhon",
+      "seedQid": "Q180237",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q103107",
+      "titleEn": "Leto",
+      "nameKo": "레토",
+      "nameEn": "Leto",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan goddess and mother of Apollo and Artemis.",
+      "resolvedTitleEn": "Leto",
+      "seedQid": "Q103107",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q18642285",
+      "titleEn": "Asteria",
+      "nameKo": "아스테리아",
+      "nameEn": "Asteria",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan goddess of nocturnal prophecy.",
+      "resolvedTitleEn": "Asteria",
+      "seedQid": "Q18642285",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q250588",
+      "titleEn": "Astraeus",
+      "nameKo": "아스트라이오스",
+      "nameEn": "Astraeus",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan god of dusk, stars, and planets.",
+      "resolvedTitleEn": "Astraeus",
+      "seedQid": "Q250588",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q457294",
+      "titleEn": "Pallas (Titan)",
+      "nameKo": "팔라스(티탄)",
+      "nameEn": "Pallas the Titan",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan associated with warfare.",
+      "resolvedTitleEn": "Pallas (Titan)",
+      "seedQid": "Q457294",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q660924",
+      "titleEn": "Perses (son of Crius)",
+      "nameKo": "페르세스",
+      "nameEn": "Perses",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Titan associated with destruction.",
+      "resolvedTitleEn": "Perses (son of Crius)",
+      "seedQid": "Q660924",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q185670",
+      "titleEn": "Echidna (mythology)",
+      "nameKo": "에키드나",
+      "nameEn": "Echidna",
+      "category": "monster",
+      "storyTags": [
+        "origins-and-titans",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Mother of many famous Greek monsters.",
+      "resolvedTitleEn": "Echidna (mythology)",
+      "seedQid": "Q185670",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q190565",
+      "titleEn": "Metis (mythology)",
+      "nameKo": "메티스",
+      "nameEn": "Metis",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "oceanids"
+      ],
+      "mandatory": false,
+      "notes": "Oceanid of wisdom and mother of Athena.",
+      "resolvedTitleEn": "Metis (mythology)",
+      "seedQid": "Q190565",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q199923",
+      "titleEn": "Dione (Titaness)",
+      "nameKo": "디오네",
+      "nameEn": "Dione",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "titans"
+      ],
+      "mandatory": false,
+      "notes": "Ancient goddess sometimes counted among the Titans.",
+      "resolvedTitleEn": "Dione (Titaness)",
+      "seedQid": "Q199923",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q548099",
+      "titleEn": "Eurynome (Oceanid)",
+      "nameKo": "에우리노메",
+      "nameEn": "Eurynome",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "oceanids"
+      ],
+      "mandatory": false,
+      "notes": "Oceanid and one of Zeus's consorts.",
+      "resolvedTitleEn": "Eurynome (Oceanid)",
+      "seedQid": "Q548099",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q542758",
+      "titleEn": "Styx",
+      "nameKo": "스틱스",
+      "nameEn": "Styx",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "oceanids",
+        "underworld"
+      ],
+      "mandatory": false,
+      "notes": "Oceanid who personifies the underworld river.",
+      "resolvedTitleEn": "Styx",
+      "seedQid": "Q542758",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q993387",
+      "titleEn": "Eurylochus",
+      "nameKo": "에우릴로코스",
+      "nameEn": "Eurylochus",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Odysseus' second-in-command and a major Odyssey crew member.",
+      "resolvedTitleEn": "Eurylochus",
+      "seedQid": "Q993387",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q48745962",
+      "titleEn": "Theban Sphinx",
+      "nameKo": "테바이의 스핑크스",
+      "nameEn": "Theban Sphinx",
+      "category": "monster",
+      "storyTags": [
+        "theban-cycle",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "sharedEnwikiPageQid": "Q151480",
+      "sharedEnwikiTitle": "Sphinx",
+      "notes": "Individual Theban Sphinx QID retained; English Wikipedia redirects to the substantive Sphinx article. Final copy must focus on Oedipus' riddle-giver.",
+      "resolvedTitleEn": "Sphinx",
+      "seedQid": "Q48745962",
+      "qidResolution": "curated-individual-qid-with-substantive-shared-enwiki-source"
+    },
+    {
+      "qid": "Q11294144",
+      "titleEn": "Castor and Pollux",
+      "nameKo": "카스토르",
+      "nameEn": "Castor",
+      "category": "hero",
+      "storyTags": [
+        "argonautica",
+        "house-of-atreus",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "sharedEnwikiPageQid": "Q190103",
+      "sharedEnwikiTitle": "Castor and Pollux",
+      "notes": "Individual QID retained; English Wikipedia uses the substantive shared Dioscuri article. Final copy must focus on Castor.",
+      "resolvedTitleEn": "Castor and Pollux",
+      "seedQid": "Q11294144",
+      "qidResolution": "curated-individual-qid-with-substantive-shared-enwiki-source"
+    },
+    {
+      "qid": "Q1438693",
+      "titleEn": "Electra (Oceanid)",
+      "nameKo": "엘렉트라(오케아니스)",
+      "nameEn": "Electra the Oceanid",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "oceanids"
+      ],
+      "mandatory": false,
+      "notes": "Oceanid mother of Iris and the Harpies.",
+      "resolvedTitleEn": "Electra (Oceanid)",
+      "seedQid": "Q1438693",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q463865",
+      "titleEn": "Pleione (mythology)",
+      "nameKo": "플레이오네",
+      "nameEn": "Pleione",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "oceanids"
+      ],
+      "mandatory": false,
+      "notes": "Oceanid mother of the Pleiades.",
+      "resolvedTitleEn": "Pleione (mythology)",
+      "seedQid": "Q463865",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q205233",
+      "titleEn": "Maia",
+      "nameKo": "마이아",
+      "nameEn": "Maia",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "pleiades"
+      ],
+      "mandatory": false,
+      "notes": "Pleiad and mother of Hermes.",
+      "resolvedTitleEn": "Maia",
+      "seedQid": "Q205233",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q112001",
+      "titleEn": "Taygete",
+      "nameKo": "타이게테",
+      "nameEn": "Taygete",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "pleiades"
+      ],
+      "mandatory": false,
+      "notes": "One of the individual Pleiades.",
+      "resolvedTitleEn": "Taygete",
+      "seedQid": "Q112001",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q763268",
+      "titleEn": "Alcyone (Pleiad)",
+      "nameKo": "알키오네",
+      "nameEn": "Alcyone",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "pleiades"
+      ],
+      "mandatory": false,
+      "notes": "One of the individual Pleiades.",
+      "resolvedTitleEn": "Alcyone (Pleiad)",
+      "seedQid": "Q763268",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q12046224",
+      "titleEn": "Castor and Pollux",
+      "nameKo": "폴리데우케스",
+      "nameEn": "Pollux",
+      "category": "hero",
+      "storyTags": [
+        "argonautica",
+        "house-of-atreus",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "sharedEnwikiPageQid": "Q190103",
+      "sharedEnwikiTitle": "Castor and Pollux",
+      "notes": "Individual QID retained; English Wikipedia uses the substantive shared Dioscuri article. Final copy must focus on Pollux.",
+      "resolvedTitleEn": "Castor and Pollux",
+      "seedQid": "Q12046224",
+      "qidResolution": "curated-individual-qid-with-substantive-shared-enwiki-source"
+    },
+    {
+      "qid": "Q748963",
+      "titleEn": "Sterope (Pleiad)",
+      "nameKo": "스테로페",
+      "nameEn": "Sterope",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "pleiades"
+      ],
+      "mandatory": false,
+      "notes": "One of the individual Pleiades.",
+      "resolvedTitleEn": "Sterope (Pleiad)",
+      "seedQid": "Q748963",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q735518",
+      "titleEn": "Merope (Pleiad)",
+      "nameKo": "메로페",
+      "nameEn": "Merope",
+      "category": "deity",
+      "storyTags": [
+        "origins-and-titans",
+        "pleiades"
+      ],
+      "mandatory": false,
+      "notes": "One of the individual Pleiades.",
+      "resolvedTitleEn": "Merope (Pleiad)",
+      "seedQid": "Q735518",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q41746",
+      "titleEn": "Achilles",
+      "nameKo": "아킬레우스",
+      "nameEn": "Achilles",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Achilles",
+      "seedQid": "Q41746",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q159666",
+      "titleEn": "Hector",
+      "nameKo": "헥토르",
+      "nameEn": "Hector",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Hector",
+      "seedQid": "Q159666",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q167646",
+      "titleEn": "Paris (mythology)",
+      "nameKo": "파리스",
+      "nameEn": "Paris",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Paris (mythology)",
+      "seedQid": "Q167646",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q164061",
+      "titleEn": "Helen of Troy",
+      "nameKo": "헬레네",
+      "nameEn": "Helen",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Helen of Troy",
+      "seedQid": "Q164061",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q170473",
+      "titleEn": "Priam",
+      "nameKo": "프리아모스",
+      "nameEn": "Priam",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Priam",
+      "seedQid": "Q170473",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q193433",
+      "titleEn": "Hecuba",
+      "nameKo": "헤카베",
+      "nameEn": "Hecuba",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Hecuba",
+      "seedQid": "Q193433",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q19376",
+      "titleEn": "Andromache",
+      "nameKo": "안드로마케",
+      "nameEn": "Andromache",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Andromache",
+      "seedQid": "Q19376",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q170779",
+      "titleEn": "Cassandra",
+      "nameKo": "카산드라",
+      "nameEn": "Cassandra",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Cassandra",
+      "seedQid": "Q170779",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q128176",
+      "titleEn": "Agamemnon",
+      "nameKo": "아가멤논",
+      "nameEn": "Agamemnon",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war",
+        "house-of-atreus",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Agamemnon",
+      "seedQid": "Q128176",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q171839",
+      "titleEn": "Menelaus",
+      "nameKo": "메넬라오스",
+      "nameEn": "Menelaus",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war",
+        "house-of-atreus",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Menelaus",
+      "seedQid": "Q171839",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q186271",
+      "titleEn": "Patroclus",
+      "nameKo": "파트로클로스",
+      "nameEn": "Patroclus",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Patroclus",
+      "seedQid": "Q186271",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q172725",
+      "titleEn": "Ajax the Great",
+      "nameKo": "대아이아스",
+      "nameEn": "Ajax the Great",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Ajax the Great",
+      "seedQid": "Q172725",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q242319",
+      "titleEn": "Ajax the Lesser",
+      "nameKo": "소아이아스",
+      "nameEn": "Ajax the Lesser",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Ajax the Lesser",
+      "seedQid": "Q242319",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q47231",
+      "titleEn": "Odysseus",
+      "nameKo": "오디세우스",
+      "nameEn": "Odysseus",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war",
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Odysseus",
+      "seedQid": "Q47231",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q208256",
+      "titleEn": "Diomedes",
+      "nameKo": "디오메데스",
+      "nameEn": "Diomedes",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Diomedes",
+      "seedQid": "Q208256",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q193267",
+      "titleEn": "Nestor (mythology)",
+      "nameKo": "네스토르",
+      "nameEn": "Nestor",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Nestor (mythology)",
+      "seedQid": "Q193267",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q82732",
+      "titleEn": "Aeneas",
+      "nameKo": "아이네이아스",
+      "nameEn": "Aeneas",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war",
+        "aeneid",
+        "roman-myth",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Aeneas",
+      "seedQid": "Q82732",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q762520",
+      "titleEn": "Sarpedon (Trojan War hero)",
+      "nameKo": "사르페돈",
+      "nameEn": "Sarpedon",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Sarpedon (Trojan War hero)",
+      "seedQid": "Q762520",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1081453",
+      "titleEn": "Glaucus (son of Hippolochus)",
+      "nameKo": "글라우코스",
+      "nameEn": "Glaucus",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Glaucus (son of Hippolochus)",
+      "seedQid": "Q1081453",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q244318",
+      "titleEn": "Briseis",
+      "nameKo": "브리세이스",
+      "nameEn": "Briseis",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Briseis",
+      "seedQid": "Q244318",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q611124",
+      "titleEn": "Chryseis",
+      "nameKo": "크리세이스",
+      "nameEn": "Chryseis",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Chryseis",
+      "seedQid": "Q611124",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q725527",
+      "titleEn": "Calchas",
+      "nameKo": "칼카스",
+      "nameEn": "Calchas",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Calchas",
+      "seedQid": "Q725527",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q663792",
+      "titleEn": "Sinon",
+      "nameKo": "시논",
+      "nameEn": "Sinon",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Sinon",
+      "seedQid": "Q663792",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q22878",
+      "titleEn": "Laocoön",
+      "nameKo": "라오콘",
+      "nameEn": "Laocoon",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Laocoön",
+      "seedQid": "Q22878",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q571969",
+      "titleEn": "Antenor (Trojan)",
+      "nameKo": "안테노르",
+      "nameEn": "Antenor",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Antenor (Trojan)",
+      "seedQid": "Q571969",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q736813",
+      "titleEn": "Deiphobus",
+      "nameKo": "데이포보스",
+      "nameEn": "Deiphobus",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Deiphobus",
+      "seedQid": "Q736813",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q867342",
+      "titleEn": "Troilus",
+      "nameKo": "트로일로스",
+      "nameEn": "Troilus",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Troilus",
+      "seedQid": "Q867342",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q750236",
+      "titleEn": "Polyxena",
+      "nameKo": "폴릭세네",
+      "nameEn": "Polyxena",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Polyxena",
+      "seedQid": "Q750236",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q322639",
+      "titleEn": "Neoptolemus",
+      "nameKo": "네오프톨레모스",
+      "nameEn": "Neoptolemus",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Neoptolemus",
+      "seedQid": "Q322639",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q212827",
+      "titleEn": "Philoctetes",
+      "nameKo": "필록테테스",
+      "nameEn": "Philoctetes",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Philoctetes",
+      "seedQid": "Q212827",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q379828",
+      "titleEn": "Penthesilea",
+      "nameKo": "펜테실레이아",
+      "nameEn": "Penthesilea",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war",
+        "amazons"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Penthesilea",
+      "seedQid": "Q379828",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q506781",
+      "titleEn": "Memnon",
+      "nameKo": "멤논",
+      "nameEn": "Memnon",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Memnon",
+      "seedQid": "Q506781",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q570434",
+      "titleEn": "Idomeneus (son of Deucalion)",
+      "nameKo": "이도메네우스",
+      "nameEn": "Idomeneus",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Idomeneus (son of Deucalion)",
+      "seedQid": "Q570434",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q878184",
+      "titleEn": "Teucer",
+      "nameKo": "테우크로스",
+      "nameEn": "Teucer",
+      "category": "hero",
+      "storyTags": [
+        "trojan-war"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Teucer",
+      "seedQid": "Q878184",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q165769",
+      "titleEn": "Penelope",
+      "nameKo": "페넬로페",
+      "nameEn": "Penelope",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Penelope",
+      "seedQid": "Q165769",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q192482",
+      "titleEn": "Telemachus",
+      "nameKo": "텔레마코스",
+      "nameEn": "Telemachus",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Telemachus",
+      "seedQid": "Q192482",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q748296",
+      "titleEn": "Laertes (father of Odysseus)",
+      "nameKo": "라에르테스",
+      "nameEn": "Laertes",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Laertes (father of Odysseus)",
+      "seedQid": "Q748296",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q615201",
+      "titleEn": "Eurycleia (nurse of Odysseus)",
+      "nameKo": "에우리클레이아",
+      "nameEn": "Eurycleia",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Eurycleia (nurse of Odysseus)",
+      "seedQid": "Q615201",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q214003",
+      "titleEn": "Mentor (Odyssey)",
+      "nameKo": "멘토르",
+      "nameEn": "Mentor",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Mentor (Odyssey)",
+      "seedQid": "Q214003",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q193567",
+      "titleEn": "Polyphemus",
+      "nameKo": "폴리페모스",
+      "nameEn": "Polyphemus",
+      "category": "monster",
+      "storyTags": [
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Individual Cyclops encountered by Odysseus.",
+      "resolvedTitleEn": "Polyphemus",
+      "seedQid": "Q193567",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q187602",
+      "titleEn": "Circe",
+      "nameKo": "키르케",
+      "nameEn": "Circe",
+      "category": "deity",
+      "storyTags": [
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Enchantress and minor goddess.",
+      "resolvedTitleEn": "Circe",
+      "seedQid": "Q187602",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q48961",
+      "titleEn": "Calypso (mythology)",
+      "nameKo": "칼립소",
+      "nameEn": "Calypso",
+      "category": "deity",
+      "storyTags": [
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Immortal nymph of Ogygia.",
+      "resolvedTitleEn": "Calypso (mythology)",
+      "seedQid": "Q48961",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q135224",
+      "titleEn": "Nausicaa",
+      "nameKo": "나우시카아",
+      "nameEn": "Nausicaa",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Nausicaa",
+      "seedQid": "Q135224",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q496595",
+      "titleEn": "Alcinous",
+      "nameKo": "알키노오스",
+      "nameEn": "Alcinous",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Alcinous",
+      "seedQid": "Q496595",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q3622209",
+      "titleEn": "Arete (mythology)",
+      "nameKo": "아레테",
+      "nameEn": "Arete",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Arete (mythology)",
+      "seedQid": "Q3622209",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q656881",
+      "titleEn": "Tiresias",
+      "nameKo": "테이레시아스",
+      "nameEn": "Tiresias",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey",
+        "theban-cycle",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Tiresias",
+      "seedQid": "Q656881",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q193115",
+      "titleEn": "Scylla",
+      "nameKo": "스킬라",
+      "nameEn": "Scylla",
+      "category": "monster",
+      "storyTags": [
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Individual sea monster.",
+      "resolvedTitleEn": "Scylla",
+      "seedQid": "Q193115",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q192082",
+      "titleEn": "Charybdis",
+      "nameKo": "카리브디스",
+      "nameEn": "Charybdis",
+      "category": "monster",
+      "storyTags": [
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Individual sea monster.",
+      "resolvedTitleEn": "Charybdis",
+      "seedQid": "Q192082",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q179844",
+      "titleEn": "Parthenope (siren)",
+      "nameKo": "파르테노페",
+      "nameEn": "Parthenope",
+      "category": "monster",
+      "storyTags": [
+        "odyssey",
+        "sirens"
+      ],
+      "mandatory": true,
+      "notes": "Required Odyssey alias: Sirens. Parthenope is an individual Siren, avoiding a group record.",
+      "resolvedTitleEn": "Parthenope (siren)",
+      "seedQid": "Q179844",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q579000",
+      "titleEn": "Antinous of Ithaca",
+      "nameKo": "안티노오스",
+      "nameEn": "Antinous",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Antinous of Ithaca",
+      "seedQid": "Q579000",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q3060909",
+      "titleEn": "Eurymachus (Odyssey)",
+      "nameKo": "에우리마코스",
+      "nameEn": "Eurymachus",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Eurymachus (Odyssey)",
+      "seedQid": "Q3060909",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1333846",
+      "titleEn": "Eumaeus",
+      "nameKo": "에우마이오스",
+      "nameEn": "Eumaeus",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Eumaeus",
+      "seedQid": "Q1333846",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1299128",
+      "titleEn": "Melanthius (Odyssey)",
+      "nameKo": "멜란티오스",
+      "nameEn": "Melanthius",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Melanthius (Odyssey)",
+      "seedQid": "Q1299128",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q935433",
+      "titleEn": "Elpenor",
+      "nameKo": "엘페노르",
+      "nameEn": "Elpenor",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Elpenor",
+      "seedQid": "Q935433",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q844808",
+      "titleEn": "Demodocus (Odyssey character)",
+      "nameKo": "데모도코스",
+      "nameEn": "Demodocus",
+      "category": "mortal",
+      "storyTags": [
+        "odyssey"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Demodocus (Odyssey character)",
+      "seedQid": "Q844808",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q122248",
+      "titleEn": "Heracles",
+      "nameKo": "헤라클레스",
+      "nameEn": "Heracles",
+      "category": "hero",
+      "storyTags": [
+        "heracles-cycle",
+        "roman-equivalents",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Roman name: Hercules.",
+      "resolvedTitleEn": "Heracles",
+      "seedQid": "Q122248",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q190543",
+      "titleEn": "Alcmene",
+      "nameKo": "알크메네",
+      "nameEn": "Alcmene",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Alcmene",
+      "seedQid": "Q190543",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q206214",
+      "titleEn": "Amphitryon",
+      "nameKo": "암피트리온",
+      "nameEn": "Amphitryon",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Amphitryon",
+      "seedQid": "Q206214",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q738862",
+      "titleEn": "Iphicles",
+      "nameKo": "이피클레스",
+      "nameEn": "Iphicles",
+      "category": "hero",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Iphicles",
+      "seedQid": "Q738862",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q929768",
+      "titleEn": "Megara (wife of Heracles)",
+      "nameKo": "메가라",
+      "nameEn": "Megara",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Megara (wife of Heracles)",
+      "seedQid": "Q929768",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q272000",
+      "titleEn": "Deianira",
+      "nameKo": "데이아네이라",
+      "nameEn": "Deianira",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Deianira",
+      "seedQid": "Q272000",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q847268",
+      "titleEn": "Hyllus",
+      "nameKo": "힐로스",
+      "nameEn": "Hyllus",
+      "category": "hero",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Hyllus",
+      "seedQid": "Q847268",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q504076",
+      "titleEn": "Iolaus",
+      "nameKo": "이올라오스",
+      "nameEn": "Iolaus",
+      "category": "hero",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Iolaus",
+      "seedQid": "Q504076",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q212087",
+      "titleEn": "Eurystheus",
+      "nameKo": "에우리스테우스",
+      "nameEn": "Eurystheus",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Eurystheus",
+      "seedQid": "Q212087",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q486698",
+      "titleEn": "Omphale",
+      "nameKo": "옴팔레",
+      "nameEn": "Omphale",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Omphale",
+      "seedQid": "Q486698",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q332752",
+      "titleEn": "Hylas",
+      "nameKo": "힐라스",
+      "nameEn": "Hylas",
+      "category": "hero",
+      "storyTags": [
+        "heracles-cycle",
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Hylas",
+      "seedQid": "Q332752",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q272006",
+      "titleEn": "Antaeus",
+      "nameKo": "안타이오스",
+      "nameEn": "Antaeus",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Antaeus",
+      "seedQid": "Q272006",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q740468",
+      "titleEn": "Busiris (king of Egypt)",
+      "nameKo": "부시리스",
+      "nameEn": "Busiris",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Busiris (king of Egypt)",
+      "seedQid": "Q740468",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q754686",
+      "titleEn": "Cacus",
+      "nameKo": "카쿠스",
+      "nameEn": "Cacus",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle",
+        "roman-myth"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Cacus",
+      "seedQid": "Q754686",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q466866",
+      "titleEn": "Nessus (centaur)",
+      "nameKo": "네소스",
+      "nameEn": "Nessus",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Nessus (centaur)",
+      "seedQid": "Q466866",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q199438",
+      "titleEn": "Nemean lion",
+      "nameKo": "네메아의 사자",
+      "nameEn": "Nemean Lion",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Individual monster defeated in the first labor.",
+      "resolvedTitleEn": "Nemean lion",
+      "seedQid": "Q199438",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q170379",
+      "titleEn": "Lernaean Hydra",
+      "nameKo": "레르네의 히드라",
+      "nameEn": "Lernaean Hydra",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Individual many-headed monster.",
+      "resolvedTitleEn": "Lernaean Hydra",
+      "seedQid": "Q170379",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q466882",
+      "titleEn": "Ceryneian Hind",
+      "nameKo": "케리네이아의 암사슴",
+      "nameEn": "Ceryneian Hind",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "notes": "Individual sacred hind captured alive.",
+      "resolvedTitleEn": "Ceryneian Hind",
+      "seedQid": "Q466882",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q334456",
+      "titleEn": "Erymanthian boar",
+      "nameKo": "에리만토스의 멧돼지",
+      "nameEn": "Erymanthian Boar",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "notes": "Individual monstrous boar.",
+      "resolvedTitleEn": "Erymanthian boar",
+      "seedQid": "Q334456",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q207663",
+      "titleEn": "Augeas",
+      "nameKo": "아우게이아스",
+      "nameEn": "Augeas",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Augeas",
+      "seedQid": "Q207663",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q746198",
+      "titleEn": "Cretan Bull",
+      "nameKo": "크레타의 황소",
+      "nameEn": "Cretan Bull",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle",
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "notes": "Individual bull captured by Heracles.",
+      "resolvedTitleEn": "Cretan Bull",
+      "seedQid": "Q746198",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q393186",
+      "titleEn": "Diomedes of Thrace",
+      "nameKo": "트라키아의 디오메데스",
+      "nameEn": "Diomedes of Thrace",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Diomedes of Thrace",
+      "seedQid": "Q393186",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q86805",
+      "titleEn": "Geryon",
+      "nameKo": "게리온",
+      "nameEn": "Geryon",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Geryon",
+      "seedQid": "Q86805",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q336230",
+      "titleEn": "Orthrus",
+      "nameKo": "오르트로스",
+      "nameEn": "Orthrus",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Orthrus",
+      "seedQid": "Q336230",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q274600",
+      "titleEn": "Ladon (mythology)",
+      "nameKo": "라돈",
+      "nameEn": "Ladon",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Ladon (mythology)",
+      "seedQid": "Q274600",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q83496",
+      "titleEn": "Cerberus",
+      "nameKo": "케르베로스",
+      "nameEn": "Cerberus",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle",
+        "underworld",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Cerberus",
+      "seedQid": "Q83496",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q210303",
+      "titleEn": "Hippolyta",
+      "nameKo": "히폴리테",
+      "nameEn": "Hippolyta",
+      "category": "hero",
+      "storyTags": [
+        "heracles-cycle",
+        "amazons",
+        "theseus-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Hippolyta",
+      "seedQid": "Q210303",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q922330",
+      "titleEn": "Lichas",
+      "nameKo": "리카스",
+      "nameEn": "Lichas",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Lichas",
+      "seedQid": "Q922330",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q916442",
+      "titleEn": "Telephus",
+      "nameKo": "텔레포스",
+      "nameEn": "Telephus",
+      "category": "hero",
+      "storyTags": [
+        "heracles-cycle",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Telephus",
+      "seedQid": "Q916442",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q690613",
+      "titleEn": "Tlepolemus",
+      "nameKo": "틀레폴레모스",
+      "nameEn": "Tlepolemus",
+      "category": "hero",
+      "storyTags": [
+        "heracles-cycle",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Tlepolemus",
+      "seedQid": "Q690613",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q183417",
+      "titleEn": "Chiron",
+      "nameKo": "케이론",
+      "nameEn": "Chiron",
+      "category": "hero",
+      "storyTags": [
+        "heracles-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Chiron",
+      "seedQid": "Q183417",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1135152",
+      "titleEn": "Pholus (mythology)",
+      "nameKo": "폴로스",
+      "nameEn": "Pholus",
+      "category": "monster",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pholus (mythology)",
+      "seedQid": "Q1135152",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q519334",
+      "titleEn": "Argos (dog)",
+      "nameKo": "아르고스",
+      "nameEn": "Argos",
+      "category": "animal",
+      "storyTags": [
+        "odyssey",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Odysseus' faithful mythological dog; an individual animal rather than a group.",
+      "resolvedTitleEn": "Argos (dog)",
+      "seedQid": "Q519334",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q192109",
+      "titleEn": "Admetus of Pherae",
+      "nameKo": "아드메토스",
+      "nameEn": "Admetus",
+      "category": "hero",
+      "storyTags": [
+        "heracles-cycle",
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Admetus of Pherae",
+      "seedQid": "Q192109",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q320449",
+      "titleEn": "Alcestis",
+      "nameKo": "알케스티스",
+      "nameEn": "Alcestis",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Alcestis",
+      "seedQid": "Q320449",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q391379",
+      "titleEn": "Achelous",
+      "nameKo": "아켈로오스",
+      "nameEn": "Achelous",
+      "category": "deity",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Achelous",
+      "seedQid": "Q391379",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q308055",
+      "titleEn": "Abderus",
+      "nameKo": "압데로스",
+      "nameEn": "Abderus",
+      "category": "hero",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "notes": "Companion of Heracles associated with the mares of Diomedes.",
+      "resolvedTitleEn": "Abderus",
+      "seedQid": "Q308055",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q939149",
+      "titleEn": "Eurytus of Oechalia",
+      "nameKo": "오이칼리아의 에우리토스",
+      "nameEn": "Eurytus of Oechalia",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Eurytus of Oechalia",
+      "seedQid": "Q939149",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q744147",
+      "titleEn": "Iole",
+      "nameKo": "이올레",
+      "nameEn": "Iole",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Iole",
+      "seedQid": "Q744147",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q3241660",
+      "titleEn": "Linus of Thrace",
+      "nameKo": "리노스",
+      "nameEn": "Linus",
+      "category": "mortal",
+      "storyTags": [
+        "heracles-cycle"
+      ],
+      "mandatory": false,
+      "notes": "Music teacher killed by the young Heracles.",
+      "resolvedTitleEn": "Linus of Thrace",
+      "seedQid": "Q3241660",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q130832",
+      "titleEn": "Perseus",
+      "nameKo": "페르세우스",
+      "nameEn": "Perseus",
+      "category": "hero",
+      "storyTags": [
+        "perseus-cycle",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Perseus",
+      "seedQid": "Q130832",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q190582",
+      "titleEn": "Danaë",
+      "nameKo": "다나에",
+      "nameEn": "Danae",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Danaë",
+      "seedQid": "Q190582",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q208017",
+      "titleEn": "Acrisius",
+      "nameKo": "아크리시오스",
+      "nameEn": "Acrisius",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Acrisius",
+      "seedQid": "Q208017",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q771241",
+      "titleEn": "Polydectes",
+      "nameKo": "폴리덱테스",
+      "nameEn": "Polydectes",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Polydectes",
+      "seedQid": "Q771241",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q189527",
+      "titleEn": "Nereus",
+      "nameKo": "네레우스",
+      "nameEn": "Nereus",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "origins-and-titans"
+      ],
+      "mandatory": false,
+      "notes": "Ancient sea god and father of the Nereids; exact individual enwiki/QID row.",
+      "resolvedTitleEn": "Nereus",
+      "seedQid": "Q189527",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q160730",
+      "titleEn": "Medusa",
+      "nameKo": "메두사",
+      "nameEn": "Medusa",
+      "category": "monster",
+      "storyTags": [
+        "perseus-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Medusa",
+      "seedQid": "Q160730",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q210883",
+      "titleEn": "Danaus",
+      "nameKo": "다나오스",
+      "nameEn": "Danaus",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle",
+        "danaiids"
+      ],
+      "mandatory": false,
+      "notes": "Mythical king and ancestor in the family line that leads to Perseus.",
+      "resolvedTitleEn": "Danaus",
+      "seedQid": "Q210883",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q472784",
+      "titleEn": "Hypermnestra",
+      "nameKo": "히페름네스트라",
+      "nameEn": "Hypermnestra",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle",
+        "danaiids"
+      ],
+      "mandatory": false,
+      "notes": "Daughter of Danaus and an ancestor in Perseus's Argive family line.",
+      "resolvedTitleEn": "Hypermnestra",
+      "seedQid": "Q472784",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q644604",
+      "titleEn": "Proetus (son of Abas)",
+      "nameKo": "프로이토스",
+      "nameEn": "Proetus",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "notes": "Individual king in the Perseus family cycle; replaces a set-index entry.",
+      "resolvedTitleEn": "Proetus (son of Abas)",
+      "seedQid": "Q644604",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1471454",
+      "titleEn": "Phineus (son of Belus)",
+      "nameKo": "아이티오피아의 피네우스",
+      "nameEn": "Phineus of Aethiopia",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "notes": "Andromeda's former suitor and a rival confronted by Perseus.",
+      "resolvedTitleEn": "Phineus (son of Belus)",
+      "seedQid": "Q1471454",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q27949366",
+      "titleEn": "Megapenthes (son of Proetus)",
+      "nameKo": "메가펜테스",
+      "nameEn": "Megapenthes",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "notes": "King who exchanged Tiryns and Mycenae with Perseus.",
+      "resolvedTitleEn": "Megapenthes (son of Proetus)",
+      "seedQid": "Q27949366",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q209489",
+      "titleEn": "Ceto",
+      "nameKo": "케토",
+      "nameEn": "Ceto",
+      "category": "deity",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Ceto",
+      "seedQid": "Q209489",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q200382",
+      "titleEn": "Phorcys",
+      "nameKo": "포르키스",
+      "nameEn": "Phorcys",
+      "category": "deity",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Phorcys",
+      "seedQid": "Q200382",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q161582",
+      "titleEn": "Andromeda (mythology)",
+      "nameKo": "안드로메다",
+      "nameEn": "Andromeda",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Andromeda (mythology)",
+      "seedQid": "Q161582",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q207681",
+      "titleEn": "Cassiopeia (mother of Andromeda)",
+      "nameKo": "카시오페이아",
+      "nameEn": "Cassiopeia",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Cassiopeia (mother of Andromeda)",
+      "seedQid": "Q207681",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q858116",
+      "titleEn": "Cepheus (father of Andromeda)",
+      "nameKo": "케페우스",
+      "nameEn": "Cepheus",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Cepheus (father of Andromeda)",
+      "seedQid": "Q858116",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q162797",
+      "titleEn": "Pegasus",
+      "nameKo": "페가수스",
+      "nameEn": "Pegasus",
+      "category": "monster",
+      "storyTags": [
+        "perseus-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pegasus",
+      "seedQid": "Q162797",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q320660",
+      "titleEn": "Chrysaor",
+      "nameKo": "크리사오르",
+      "nameEn": "Chrysaor",
+      "category": "hero",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Chrysaor",
+      "seedQid": "Q320660",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q334787",
+      "titleEn": "Astyanax",
+      "nameKo": "아스티아낙스",
+      "nameEn": "Astyanax",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Son of Hector and Andromache; major Trojan War family figure.",
+      "resolvedTitleEn": "Astyanax",
+      "seedQid": "Q334787",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q26296",
+      "titleEn": "Electryon",
+      "nameKo": "엘렉트리온",
+      "nameEn": "Electryon",
+      "category": "mortal",
+      "storyTags": [
+        "perseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Electryon",
+      "seedQid": "Q26296",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1320718",
+      "titleEn": "Theseus",
+      "nameKo": "테세우스",
+      "nameEn": "Theseus",
+      "category": "hero",
+      "storyTags": [
+        "theseus-cycle",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Theseus",
+      "seedQid": "Q1320718",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q191725",
+      "titleEn": "Aegeus",
+      "nameKo": "아이게우스",
+      "nameEn": "Aegeus",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Aegeus",
+      "seedQid": "Q191725",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q11921121",
+      "titleEn": "Aethra (mother of Theseus)",
+      "nameKo": "아이트라",
+      "nameEn": "Aethra",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Aethra (mother of Theseus)",
+      "seedQid": "Q11921121",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q750580",
+      "titleEn": "Pittheus",
+      "nameKo": "피테우스",
+      "nameEn": "Pittheus",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pittheus",
+      "seedQid": "Q750580",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q129866",
+      "titleEn": "Minotaur",
+      "nameKo": "미노타우로스",
+      "nameEn": "Minotaur",
+      "category": "monster",
+      "storyTags": [
+        "theseus-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Individual bull-headed monster.",
+      "resolvedTitleEn": "Minotaur",
+      "seedQid": "Q129866",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q184874",
+      "titleEn": "Ariadne",
+      "nameKo": "아리아드네",
+      "nameEn": "Ariadne",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Ariadne",
+      "seedQid": "Q184874",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q212818",
+      "titleEn": "Phaedra (mythology)",
+      "nameKo": "파이드라",
+      "nameEn": "Phaedra",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Phaedra (mythology)",
+      "seedQid": "Q212818",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q502156",
+      "titleEn": "Pirithous",
+      "nameKo": "페이리토오스",
+      "nameEn": "Pirithous",
+      "category": "hero",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pirithous",
+      "seedQid": "Q502156",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q271949",
+      "titleEn": "Procrustes",
+      "nameKo": "프로크루스테스",
+      "nameEn": "Procrustes",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Procrustes",
+      "seedQid": "Q271949",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q843335",
+      "titleEn": "Sinis (mythology)",
+      "nameKo": "시니스",
+      "nameEn": "Sinis",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Sinis (mythology)",
+      "seedQid": "Q843335",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1469237",
+      "titleEn": "Sciron",
+      "nameKo": "스키론",
+      "nameEn": "Sciron",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Sciron",
+      "seedQid": "Q1469237",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q660623",
+      "titleEn": "Numitor",
+      "nameKo": "누미토르",
+      "nameEn": "Numitor",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "founding-of-rome"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Numitor",
+      "seedQid": "Q660623",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q28126889",
+      "titleEn": "Periphetes (son of Hephaestus)",
+      "nameKo": "페리페테스",
+      "nameEn": "Periphetes",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Periphetes (son of Hephaestus)",
+      "seedQid": "Q28126889",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1751992",
+      "titleEn": "Crommyonian Sow",
+      "nameKo": "크로미온의 암퇘지",
+      "nameEn": "Crommyonian Sow",
+      "category": "monster",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "notes": "Individual monster slain by Theseus.",
+      "resolvedTitleEn": "Crommyonian Sow",
+      "seedQid": "Q1751992",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1559958",
+      "titleEn": "Cocalus",
+      "nameKo": "코칼로스",
+      "nameEn": "Cocalus",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "notes": "King who shelters Daedalus after his escape from Crete.",
+      "resolvedTitleEn": "Cocalus",
+      "seedQid": "Q1559958",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q580862",
+      "titleEn": "Antiope (Amazon)",
+      "nameKo": "안티오페",
+      "nameEn": "Antiope",
+      "category": "hero",
+      "storyTags": [
+        "theseus-cycle",
+        "amazons"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Antiope (Amazon)",
+      "seedQid": "Q580862",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q348668",
+      "titleEn": "Acamas (son of Theseus)",
+      "nameKo": "아카마스",
+      "nameEn": "Acamas",
+      "category": "hero",
+      "storyTags": [
+        "theseus-cycle",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Acamas (son of Theseus)",
+      "seedQid": "Q348668",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q912376",
+      "titleEn": "Demophon of Athens",
+      "nameKo": "데모폰",
+      "nameEn": "Demophon",
+      "category": "hero",
+      "storyTags": [
+        "theseus-cycle",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Demophon of Athens",
+      "seedQid": "Q912376",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q338201",
+      "titleEn": "Hippolytus of Athens",
+      "nameKo": "히폴리토스",
+      "nameEn": "Hippolytus",
+      "category": "hero",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Hippolytus of Athens",
+      "seedQid": "Q338201",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q2022766",
+      "titleEn": "Perigune",
+      "nameKo": "페리구네",
+      "nameEn": "Perigune",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Perigune",
+      "seedQid": "Q2022766",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1234213",
+      "titleEn": "Hecale",
+      "nameKo": "헤칼레",
+      "nameEn": "Hecale",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Hecale",
+      "seedQid": "Q1234213",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1330532",
+      "titleEn": "Lycomedes of Scyros",
+      "nameKo": "스키로스의 리코메데스",
+      "nameEn": "Lycomedes of Scyros",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Lycomedes of Scyros",
+      "seedQid": "Q1330532",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q23168",
+      "titleEn": "Minos",
+      "nameKo": "미노스",
+      "nameEn": "Minos",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle",
+        "crete",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Minos",
+      "seedQid": "Q23168",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q203236",
+      "titleEn": "Pasiphaë",
+      "nameKo": "파시파에",
+      "nameEn": "Pasiphae",
+      "category": "mortal",
+      "storyTags": [
+        "theseus-cycle",
+        "crete"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pasiphaë",
+      "seedQid": "Q203236",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q134756",
+      "titleEn": "Daedalus",
+      "nameKo": "다이달로스",
+      "nameEn": "Daedalus",
+      "category": "hero",
+      "storyTags": [
+        "theseus-cycle",
+        "crete",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Daedalus",
+      "seedQid": "Q134756",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q176758",
+      "titleEn": "Jason",
+      "nameKo": "이아손",
+      "nameEn": "Jason",
+      "category": "hero",
+      "storyTags": [
+        "argonautica",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Jason",
+      "seedQid": "Q176758",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q174278",
+      "titleEn": "Medea",
+      "nameKo": "메데이아",
+      "nameEn": "Medea",
+      "category": "hero",
+      "storyTags": [
+        "argonautica",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Medea",
+      "seedQid": "Q174278",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q410082",
+      "titleEn": "Aeson",
+      "nameKo": "아이손",
+      "nameEn": "Aeson",
+      "category": "mortal",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Aeson",
+      "seedQid": "Q410082",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q182439",
+      "titleEn": "Pelias",
+      "nameKo": "펠리아스",
+      "nameEn": "Pelias",
+      "category": "mortal",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pelias",
+      "seedQid": "Q182439",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q729332",
+      "titleEn": "Helenus (son of Priam)",
+      "nameKo": "헬레노스",
+      "nameEn": "Helenus",
+      "category": "mortal",
+      "storyTags": [
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "notes": "Trojan prince and seer, son of Priam and Hecuba.",
+      "resolvedTitleEn": "Helenus (son of Priam)",
+      "seedQid": "Q729332",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1126715",
+      "titleEn": "Tyro",
+      "nameKo": "티로",
+      "nameEn": "Tyro",
+      "category": "mortal",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Tyro",
+      "seedQid": "Q1126715",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q731181",
+      "titleEn": "Pheres (son of Cretheus)",
+      "nameKo": "페레스",
+      "nameEn": "Pheres",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pheres (son of Cretheus)",
+      "seedQid": "Q731181",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q482134",
+      "titleEn": "Amythaon",
+      "nameKo": "아미타온",
+      "nameEn": "Amythaon",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Amythaon",
+      "seedQid": "Q482134",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q743482",
+      "titleEn": "Phrixus",
+      "nameKo": "프릭소스",
+      "nameEn": "Phrixus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Phrixus",
+      "seedQid": "Q743482",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q638578",
+      "titleEn": "Helle (mythology)",
+      "nameKo": "헬레",
+      "nameEn": "Helle",
+      "category": "mortal",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Helle (mythology)",
+      "seedQid": "Q638578",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q241971",
+      "titleEn": "Aeëtes",
+      "nameKo": "아이에테스",
+      "nameEn": "Aeetes",
+      "category": "mortal",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Aeëtes",
+      "seedQid": "Q241971",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q391010",
+      "titleEn": "Chalciope (daughter of Aeetes)",
+      "nameKo": "칼키오페",
+      "nameEn": "Chalciope",
+      "category": "mortal",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Chalciope (daughter of Aeetes)",
+      "seedQid": "Q391010",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q333658",
+      "titleEn": "Absyrtus",
+      "nameKo": "압시르토스",
+      "nameEn": "Absyrtus",
+      "category": "mortal",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Absyrtus",
+      "seedQid": "Q333658",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1136130",
+      "titleEn": "Idas (son of Aphareus)",
+      "nameKo": "이다스",
+      "nameEn": "Idas",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Idas (son of Aphareus)",
+      "seedQid": "Q1136130",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1124866",
+      "titleEn": "Lynceus (son of Aphareus)",
+      "nameKo": "륑케우스",
+      "nameEn": "Lynceus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Lynceus (son of Aphareus)",
+      "seedQid": "Q1124866",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q16331922",
+      "titleEn": "Erginus (Argonaut)",
+      "nameKo": "에르기노스",
+      "nameEn": "Erginus the Argonaut",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Erginus (Argonaut)",
+      "seedQid": "Q16331922",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1672196",
+      "titleEn": "Iphitus (son of Eurytus)",
+      "nameKo": "이피토스",
+      "nameEn": "Iphitus of Oechalia",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Iphitus (son of Eurytus)",
+      "seedQid": "Q1672196",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q174353",
+      "titleEn": "Orpheus",
+      "nameKo": "오르페우스",
+      "nameEn": "Orpheus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Orpheus",
+      "seedQid": "Q174353",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q208588",
+      "titleEn": "Eurydice",
+      "nameKo": "에우리디케",
+      "nameEn": "Eurydice",
+      "category": "spirit",
+      "storyTags": [
+        "orpheus-cycle",
+        "underworld",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Eurydice",
+      "seedQid": "Q208588",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q660196",
+      "titleEn": "Ascalaphus (son of Ares)",
+      "nameKo": "아스칼라포스",
+      "nameEn": "Ascalaphus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Ascalaphus (son of Ares)",
+      "seedQid": "Q660196",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1655397",
+      "titleEn": "Ialmenus",
+      "nameKo": "이알메노스",
+      "nameEn": "Ialmenus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Ialmenus",
+      "seedQid": "Q1655397",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q749123",
+      "titleEn": "Euphemus",
+      "nameKo": "에우페모스",
+      "nameEn": "Euphemus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Euphemus",
+      "seedQid": "Q749123",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q492938",
+      "titleEn": "Mopsus (Argonaut)",
+      "nameKo": "몹소스",
+      "nameEn": "Mopsus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Mopsus (Argonaut)",
+      "seedQid": "Q492938",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q654257",
+      "titleEn": "Tiphys",
+      "nameKo": "티피스",
+      "nameEn": "Tiphys",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Tiphys",
+      "seedQid": "Q654257",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1075014",
+      "titleEn": "Argus (Argonaut)",
+      "nameKo": "아르고스(아르고나우테스)",
+      "nameEn": "Argus the Argonaut",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Argus (Argonaut)",
+      "seedQid": "Q1075014",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q2446902",
+      "titleEn": "Ancaeus (son of Lycurgus)",
+      "nameKo": "안카이오스",
+      "nameEn": "Ancaeus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Ancaeus (son of Lycurgus)",
+      "seedQid": "Q2446902",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q321541",
+      "titleEn": "Meleager",
+      "nameKo": "멜레아그로스",
+      "nameEn": "Meleager",
+      "category": "hero",
+      "storyTags": [
+        "argonautica",
+        "calydonian-hunt"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Meleager",
+      "seedQid": "Q321541",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q190323",
+      "titleEn": "Atalanta",
+      "nameKo": "아탈란테",
+      "nameEn": "Atalanta",
+      "category": "hero",
+      "storyTags": [
+        "argonautica",
+        "calydonian-hunt",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Atalanta",
+      "seedQid": "Q190323",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q178641",
+      "titleEn": "Peleus",
+      "nameKo": "펠레우스",
+      "nameEn": "Peleus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Peleus",
+      "seedQid": "Q178641",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q331327",
+      "titleEn": "Telamon",
+      "nameKo": "텔라몬",
+      "nameEn": "Telamon",
+      "category": "hero",
+      "storyTags": [
+        "argonautica",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Telamon",
+      "seedQid": "Q331327",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q975447",
+      "titleEn": "Oileus",
+      "nameKo": "오일레우스",
+      "nameEn": "Oileus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Oileus",
+      "seedQid": "Q975447",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q655566",
+      "titleEn": "Ascanius",
+      "nameKo": "아스카니우스",
+      "nameEn": "Ascanius",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Ascanius",
+      "seedQid": "Q655566",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1132772",
+      "titleEn": "Caeneus",
+      "nameKo": "카이네우스",
+      "nameEn": "Caeneus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Caeneus",
+      "seedQid": "Q1132772",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q416384",
+      "titleEn": "Acastus",
+      "nameKo": "아카스토스",
+      "nameEn": "Acastus",
+      "category": "hero",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Acastus",
+      "seedQid": "Q416384",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q697942",
+      "titleEn": "Amykos",
+      "nameKo": "아미코스",
+      "nameEn": "Amycus",
+      "category": "mortal",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Amykos",
+      "seedQid": "Q697942",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q657174",
+      "titleEn": "Talos",
+      "nameKo": "탈로스",
+      "nameEn": "Talos",
+      "category": "monster",
+      "storyTags": [
+        "argonautica",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Individual bronze guardian.",
+      "resolvedTitleEn": "Talos",
+      "seedQid": "Q657174",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q375174",
+      "titleEn": "Creusa (wife of Aeneas)",
+      "nameKo": "크레우사",
+      "nameEn": "Creusa",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "aeneid",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Creusa (wife of Aeneas)",
+      "seedQid": "Q375174",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q207234",
+      "titleEn": "Bellona (goddess)",
+      "nameKo": "벨로나",
+      "nameEn": "Bellona",
+      "category": "deity",
+      "storyTags": [
+        "major-deities",
+        "roman-myth",
+        "roman-equivalents"
+      ],
+      "mandatory": false,
+      "notes": "Roman war goddess associated with the Greek Enyo; exact individual enwiki/QID row.",
+      "resolvedTitleEn": "Bellona (goddess)",
+      "seedQid": "Q207234",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q3141720",
+      "titleEn": "Ocypete",
+      "nameKo": "오키페테",
+      "nameEn": "Ocypete",
+      "category": "monster",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "notes": "Individual Harpy.",
+      "resolvedTitleEn": "Ocypete",
+      "seedQid": "Q3141720",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q641065",
+      "titleEn": "Phineus",
+      "nameKo": "피네우스",
+      "nameEn": "Phineus",
+      "category": "mortal",
+      "storyTags": [
+        "argonautica"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Phineus",
+      "seedQid": "Q641065",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q130890",
+      "titleEn": "Oedipus",
+      "nameKo": "오이디푸스",
+      "nameEn": "Oedipus",
+      "category": "hero",
+      "storyTags": [
+        "theban-cycle",
+        "familiar-media"
+      ],
+      "mandatory": true,
+      "resolvedTitleEn": "Oedipus",
+      "seedQid": "Q130890",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131445",
+      "titleEn": "Jocasta",
+      "nameKo": "이오카스테",
+      "nameEn": "Jocasta",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Jocasta",
+      "seedQid": "Q131445",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q463898",
+      "titleEn": "Laius",
+      "nameKo": "라이오스",
+      "nameEn": "Laius",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Laius",
+      "seedQid": "Q463898",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q732066",
+      "titleEn": "Creon (king of Thebes)",
+      "nameKo": "크레온",
+      "nameEn": "Creon",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Creon (king of Thebes)",
+      "seedQid": "Q732066",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131351",
+      "titleEn": "Antigone",
+      "nameKo": "안티고네",
+      "nameEn": "Antigone",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Antigone",
+      "seedQid": "Q131351",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q753902",
+      "titleEn": "Ismene",
+      "nameKo": "이스메네",
+      "nameEn": "Ismene",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Ismene",
+      "seedQid": "Q753902",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q506550",
+      "titleEn": "Eteocles",
+      "nameKo": "에테오클레스",
+      "nameEn": "Eteocles",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Eteocles",
+      "seedQid": "Q506550",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q334817",
+      "titleEn": "Polynices",
+      "nameKo": "폴리네이케스",
+      "nameEn": "Polynices",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Polynices",
+      "seedQid": "Q334817",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q733985",
+      "titleEn": "Haemon",
+      "nameKo": "하이몬",
+      "nameEn": "Haemon",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Haemon",
+      "seedQid": "Q733985",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q27613",
+      "titleEn": "Cadmus",
+      "nameKo": "카드모스",
+      "nameEn": "Cadmus",
+      "category": "hero",
+      "storyTags": [
+        "theban-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Cadmus",
+      "seedQid": "Q27613",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q165170",
+      "titleEn": "Europa (consort of Zeus)",
+      "nameKo": "에우로페",
+      "nameEn": "Europa",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle",
+        "crete",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Europa (consort of Zeus)",
+      "seedQid": "Q165170",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q776139",
+      "titleEn": "Semele",
+      "nameKo": "세멜레",
+      "nameEn": "Semele",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Semele",
+      "seedQid": "Q776139",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q208531",
+      "titleEn": "Actaeon",
+      "nameKo": "악타이온",
+      "nameEn": "Actaeon",
+      "category": "hero",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Actaeon",
+      "seedQid": "Q208531",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q391091",
+      "titleEn": "Pentheus",
+      "nameKo": "펜테우스",
+      "nameEn": "Pentheus",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pentheus",
+      "seedQid": "Q391091",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q223690",
+      "titleEn": "Ino (mythology)",
+      "nameKo": "이노",
+      "nameEn": "Ino",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Ino (mythology)",
+      "seedQid": "Q223690",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q143880",
+      "titleEn": "Athamas",
+      "nameKo": "아타마스",
+      "nameEn": "Athamas",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Athamas",
+      "seedQid": "Q143880",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q381459",
+      "titleEn": "Agave (daughter of Cadmus)",
+      "nameKo": "아가우에",
+      "nameEn": "Agave",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Agave (daughter of Cadmus)",
+      "seedQid": "Q381459",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1061554",
+      "titleEn": "Polydorus (son of Cadmus)",
+      "nameKo": "폴리도로스",
+      "nameEn": "Polydorus of Thebes",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Polydorus (son of Cadmus)",
+      "seedQid": "Q1061554",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q847005",
+      "titleEn": "Labdacus",
+      "nameKo": "랍다코스",
+      "nameEn": "Labdacus",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Labdacus",
+      "seedQid": "Q847005",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q242835",
+      "titleEn": "Amphion (son of Zeus and Antiope)",
+      "nameKo": "암피온",
+      "nameEn": "Amphion",
+      "category": "hero",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "sharedEnwikiPageQid": "Q23015791",
+      "sharedEnwikiTitle": "Amphion and Zethus",
+      "notes": "Individual QID retained; English Wikipedia redirects to a substantive shared article with his twin Zethus. Final copy must focus on Amphion.",
+      "resolvedTitleEn": "Amphion and Zethus",
+      "seedQid": "Q242835",
+      "qidResolution": "curated-individual-qid-with-substantive-shared-enwiki-source"
+    },
+    {
+      "qid": "Q889656",
+      "titleEn": "Amulius",
+      "nameKo": "아물리우스",
+      "nameEn": "Amulius",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "founding-of-rome"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Amulius",
+      "seedQid": "Q889656",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q213621",
+      "titleEn": "Niobe",
+      "nameKo": "니오베",
+      "nameEn": "Niobe",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Niobe",
+      "seedQid": "Q213621",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q833806",
+      "titleEn": "Capaneus",
+      "nameKo": "카파네우스",
+      "nameEn": "Capaneus",
+      "category": "hero",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Capaneus",
+      "seedQid": "Q833806",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q330584",
+      "titleEn": "Amphiaraus",
+      "nameKo": "암피아라오스",
+      "nameEn": "Amphiaraus",
+      "category": "hero",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Amphiaraus",
+      "seedQid": "Q330584",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q223152",
+      "titleEn": "Adrastus",
+      "nameKo": "아드라스토스",
+      "nameEn": "Adrastus",
+      "category": "hero",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Adrastus",
+      "seedQid": "Q223152",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q250506",
+      "titleEn": "Tydeus",
+      "nameKo": "티데우스",
+      "nameEn": "Tydeus",
+      "category": "hero",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Tydeus",
+      "seedQid": "Q250506",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q976463",
+      "titleEn": "Hippomedon (Seven against Thebes)",
+      "nameKo": "히포메돈",
+      "nameEn": "Hippomedon",
+      "category": "hero",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Hippomedon (Seven against Thebes)",
+      "seedQid": "Q976463",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1128942",
+      "titleEn": "Parthenopaeus",
+      "nameKo": "파르테노파이오스",
+      "nameEn": "Parthenopaeus",
+      "category": "hero",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Parthenopaeus",
+      "seedQid": "Q1128942",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1125040",
+      "titleEn": "Eriphyle",
+      "nameKo": "에리필레",
+      "nameEn": "Eriphyle",
+      "category": "mortal",
+      "storyTags": [
+        "theban-cycle"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Eriphyle",
+      "seedQid": "Q1125040",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1402198",
+      "titleEn": "Hersilia",
+      "nameKo": "헤르실리아",
+      "nameEn": "Hersilia",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "founding-of-rome"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Hersilia",
+      "seedQid": "Q1402198",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q192469",
+      "titleEn": "Atreus",
+      "nameKo": "아트레우스",
+      "nameEn": "Atreus",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Atreus",
+      "seedQid": "Q192469",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q622504",
+      "titleEn": "Thyestes",
+      "nameKo": "티에스테스",
+      "nameEn": "Thyestes",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Thyestes",
+      "seedQid": "Q622504",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q182101",
+      "titleEn": "Tantalus",
+      "nameKo": "탄탈로스",
+      "nameEn": "Tantalus",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus",
+        "underworld",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Tantalus",
+      "seedQid": "Q182101",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q192485",
+      "titleEn": "Pelops",
+      "nameKo": "펠롭스",
+      "nameEn": "Pelops",
+      "category": "hero",
+      "storyTags": [
+        "house-of-atreus"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pelops",
+      "seedQid": "Q192485",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q328354",
+      "titleEn": "Hippodamia (daughter of Oenomaus)",
+      "nameKo": "히포다메이아",
+      "nameEn": "Hippodamia",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Hippodamia (daughter of Oenomaus)",
+      "seedQid": "Q328354",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q847890",
+      "titleEn": "Oenomaus",
+      "nameKo": "오이노마오스",
+      "nameEn": "Oenomaus",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Oenomaus",
+      "seedQid": "Q847890",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131157",
+      "titleEn": "Clytemnestra",
+      "nameKo": "클리타임네스트라",
+      "nameEn": "Clytemnestra",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus",
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Clytemnestra",
+      "seedQid": "Q131157",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q212091",
+      "titleEn": "Aegisthus",
+      "nameKo": "아이기스토스",
+      "nameEn": "Aegisthus",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Aegisthus",
+      "seedQid": "Q212091",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q192407",
+      "titleEn": "Orestes",
+      "nameKo": "오레스테스",
+      "nameEn": "Orestes",
+      "category": "hero",
+      "storyTags": [
+        "house-of-atreus",
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Orestes",
+      "seedQid": "Q192407",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131651",
+      "titleEn": "Electra",
+      "nameKo": "엘렉트라(아가멤논의 딸)",
+      "nameEn": "Electra of Mycenae",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus",
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Daughter of Agamemnon; distinct from the Oceanid Electra.",
+      "resolvedTitleEn": "Electra",
+      "seedQid": "Q131651",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q192673",
+      "titleEn": "Iphigenia",
+      "nameKo": "이피게네이아",
+      "nameEn": "Iphigenia",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus",
+        "trojan-war",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Iphigenia",
+      "seedQid": "Q192673",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q494886",
+      "titleEn": "Pylades",
+      "nameKo": "필라데스",
+      "nameEn": "Pylades",
+      "category": "hero",
+      "storyTags": [
+        "house-of-atreus"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pylades",
+      "seedQid": "Q494886",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q192946",
+      "titleEn": "Tyndareus",
+      "nameKo": "틴다레오스",
+      "nameEn": "Tyndareus",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus"
+      ],
+      "mandatory": false,
+      "notes": "Individual king of Sparta in the House of Atreus story network; replaces a set-index entry.",
+      "resolvedTitleEn": "Tyndareus",
+      "seedQid": "Q192946",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q658523",
+      "titleEn": "Hermione (mythology)",
+      "nameKo": "헤르미오네",
+      "nameEn": "Hermione",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Hermione (mythology)",
+      "seedQid": "Q658523",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q508543",
+      "titleEn": "Aerope",
+      "nameKo": "아에로페",
+      "nameEn": "Aerope",
+      "category": "mortal",
+      "storyTags": [
+        "house-of-atreus"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Aerope",
+      "seedQid": "Q508543",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q34041",
+      "titleEn": "Icarus",
+      "nameKo": "이카로스",
+      "nameEn": "Icarus",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media",
+        "crete"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Icarus",
+      "seedQid": "Q34041",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q179256",
+      "titleEn": "Narcissus (mythology)",
+      "nameKo": "나르키소스",
+      "nameEn": "Narcissus",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Narcissus (mythology)",
+      "seedQid": "Q179256",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q207368",
+      "titleEn": "Echo (mythology)",
+      "nameKo": "에코",
+      "nameEn": "Echo",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Echo (mythology)",
+      "seedQid": "Q207368",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q308398",
+      "titleEn": "Midas",
+      "nameKo": "미다스",
+      "nameEn": "Midas",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Midas",
+      "seedQid": "Q308398",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q192343",
+      "titleEn": "Pygmalion (mythology)",
+      "nameKo": "피그말리온",
+      "nameEn": "Pygmalion",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pygmalion (mythology)",
+      "seedQid": "Q192343",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q3757460",
+      "titleEn": "Galatea (mythological statue)",
+      "nameKo": "갈라테이아",
+      "nameEn": "Galatea",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Statue brought to life in the Pygmalion tradition.",
+      "resolvedTitleEn": "Galatea (mythological statue)",
+      "seedQid": "Q3757460",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q190082",
+      "titleEn": "Arachne",
+      "nameKo": "아라크네",
+      "nameEn": "Arachne",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Arachne",
+      "seedQid": "Q190082",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q102561",
+      "titleEn": "Sisyphus",
+      "nameKo": "시시포스",
+      "nameEn": "Sisyphus",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "underworld",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Sisyphus",
+      "seedQid": "Q102561",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q271891",
+      "titleEn": "Ixion",
+      "nameKo": "익시온",
+      "nameEn": "Ixion",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "underworld"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Ixion",
+      "seedQid": "Q271891",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q189872",
+      "titleEn": "Bellerophon",
+      "nameKo": "벨레로폰",
+      "nameEn": "Bellerophon",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Bellerophon",
+      "seedQid": "Q189872",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q182790",
+      "titleEn": "Chimera (mythology)",
+      "nameKo": "키마이라",
+      "nameEn": "Chimera",
+      "category": "monster",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Individual hybrid monster.",
+      "resolvedTitleEn": "Chimera (mythology)",
+      "seedQid": "Q182790",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131346",
+      "titleEn": "Pandora",
+      "nameKo": "판도라",
+      "nameEn": "Pandora",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pandora",
+      "seedQid": "Q131346",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q207715",
+      "titleEn": "Deucalion",
+      "nameKo": "데우칼리온",
+      "nameEn": "Deucalion",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "flood-myth"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Deucalion",
+      "seedQid": "Q207715",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q622809",
+      "titleEn": "Pyrrha",
+      "nameKo": "피라",
+      "nameEn": "Pyrrha",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "flood-myth"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Pyrrha",
+      "seedQid": "Q622809",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q203480",
+      "titleEn": "Phaethon",
+      "nameKo": "파에톤",
+      "nameEn": "Phaethon",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Phaethon",
+      "seedQid": "Q203480",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q599737",
+      "titleEn": "Marsyas",
+      "nameKo": "마르시아스",
+      "nameEn": "Marsyas",
+      "category": "spirit",
+      "storyTags": [
+        "famous-myths-and-aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Marsyas",
+      "seedQid": "Q599737",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q163920",
+      "titleEn": "Adonis",
+      "nameKo": "아도니스",
+      "nameEn": "Adonis",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Adonis",
+      "seedQid": "Q163920",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q272047",
+      "titleEn": "Endymion (mythology)",
+      "nameKo": "엔디미온",
+      "nameEn": "Endymion",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Endymion (mythology)",
+      "seedQid": "Q272047",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q201261",
+      "titleEn": "Orion (mythology)",
+      "nameKo": "오리온",
+      "nameEn": "Orion",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Orion (mythology)",
+      "seedQid": "Q201261",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q131588",
+      "titleEn": "Ganymede (mythology)",
+      "nameKo": "가니메데스",
+      "nameEn": "Ganymede",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "aliasesKo": [
+        "가니메데"
+      ],
+      "resolvedTitleEn": "Ganymede (mythology)",
+      "seedQid": "Q131588",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q182019",
+      "titleEn": "Leda (mythology)",
+      "nameKo": "레다",
+      "nameEn": "Leda",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Leda (mythology)",
+      "seedQid": "Q182019",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q179014",
+      "titleEn": "Io (mythology)",
+      "nameKo": "이오",
+      "nameEn": "Io",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Io (mythology)",
+      "seedQid": "Q179014",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q203673",
+      "titleEn": "Callisto (mythology)",
+      "nameKo": "칼리스토",
+      "nameEn": "Callisto",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Callisto (mythology)",
+      "seedQid": "Q203673",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q194015",
+      "titleEn": "Daphne",
+      "nameKo": "다프네",
+      "nameEn": "Daphne",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Daphne",
+      "seedQid": "Q194015",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q207273",
+      "titleEn": "Hyacinth (mythology)",
+      "nameKo": "히아킨토스",
+      "nameEn": "Hyacinth",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Hyacinth (mythology)",
+      "seedQid": "Q207273",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q843382",
+      "titleEn": "Psyche (mythology)",
+      "nameKo": "프시케",
+      "nameEn": "Psyche",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Psyche (mythology)",
+      "seedQid": "Q843382",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1643451",
+      "titleEn": "Alecto",
+      "nameKo": "알렉토",
+      "nameEn": "Alecto",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "underworld"
+      ],
+      "mandatory": false,
+      "notes": "Individual Erinys (Fury).",
+      "resolvedTitleEn": "Alecto",
+      "seedQid": "Q1643451",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q371545",
+      "titleEn": "Megaera",
+      "nameKo": "메가이라",
+      "nameEn": "Megaera",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "underworld"
+      ],
+      "mandatory": false,
+      "notes": "Individual Erinys (Fury).",
+      "resolvedTitleEn": "Megaera",
+      "seedQid": "Q371545",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q3991817",
+      "titleEn": "Tisiphone",
+      "nameKo": "티시포네",
+      "nameEn": "Tisiphone",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "underworld"
+      ],
+      "mandatory": false,
+      "notes": "Individual Erinys (Fury).",
+      "resolvedTitleEn": "Tisiphone",
+      "seedQid": "Q3991817",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q829669",
+      "titleEn": "Clotho",
+      "nameKo": "클로토",
+      "nameEn": "Clotho",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "fates"
+      ],
+      "mandatory": false,
+      "notes": "Individual Moira (Fate).",
+      "resolvedTitleEn": "Clotho",
+      "seedQid": "Q829669",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q898947",
+      "titleEn": "Lachesis",
+      "nameKo": "라케시스",
+      "nameEn": "Lachesis",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "fates"
+      ],
+      "mandatory": false,
+      "notes": "Individual Moira (Fate).",
+      "resolvedTitleEn": "Lachesis",
+      "seedQid": "Q898947",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q753294",
+      "titleEn": "Atropos",
+      "nameKo": "아트로포스",
+      "nameEn": "Atropos",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "fates"
+      ],
+      "mandatory": false,
+      "notes": "Individual Moira (Fate).",
+      "resolvedTitleEn": "Atropos",
+      "seedQid": "Q753294",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q103975",
+      "titleEn": "Calliope",
+      "nameKo": "칼리오페",
+      "nameEn": "Calliope",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "muses"
+      ],
+      "mandatory": false,
+      "notes": "Individual Muse of epic poetry.",
+      "resolvedTitleEn": "Calliope",
+      "seedQid": "Q103975",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q103992",
+      "titleEn": "Melpomene",
+      "nameKo": "멜포메네",
+      "nameEn": "Melpomene",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "muses"
+      ],
+      "mandatory": false,
+      "notes": "Individual Muse of tragedy.",
+      "resolvedTitleEn": "Melpomene",
+      "seedQid": "Q103992",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q104042",
+      "titleEn": "Terpsichore",
+      "nameKo": "테르프시코레",
+      "nameEn": "Terpsichore",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "muses"
+      ],
+      "mandatory": false,
+      "notes": "Individual Muse of dance.",
+      "resolvedTitleEn": "Terpsichore",
+      "seedQid": "Q104042",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q108019",
+      "titleEn": "Thalia (Muse)",
+      "nameKo": "탈리아",
+      "nameEn": "Thalia the Muse",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "muses"
+      ],
+      "mandatory": false,
+      "notes": "Individual Muse of comedy.",
+      "resolvedTitleEn": "Thalia (Muse)",
+      "seedQid": "Q108019",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q167685",
+      "titleEn": "Janus",
+      "nameKo": "야누스",
+      "nameEn": "Janus",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "roman-deities",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "notes": "Distinctively Roman god of beginnings and doorways.",
+      "resolvedTitleEn": "Janus",
+      "seedQid": "Q167685",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q320333",
+      "titleEn": "Quirinus",
+      "nameKo": "퀴리누스",
+      "nameEn": "Quirinus",
+      "category": "deity",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "roman-deities"
+      ],
+      "mandatory": false,
+      "notes": "Roman god linked with the deified Romulus.",
+      "resolvedTitleEn": "Quirinus",
+      "seedQid": "Q320333",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q2186",
+      "titleEn": "Romulus",
+      "nameKo": "로물루스",
+      "nameEn": "Romulus",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Romulus",
+      "seedQid": "Q2186",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1242632",
+      "titleEn": "Remus",
+      "nameKo": "레무스",
+      "nameEn": "Remus",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "sharedEnwikiPageQid": "Q2197",
+      "sharedEnwikiTitle": "Romulus and Remus",
+      "notes": "Individual QID retained; English Wikipedia redirects to a substantive shared article about the twins. Final copy must focus on Remus.",
+      "resolvedTitleEn": "Romulus and Remus",
+      "seedQid": "Q1242632",
+      "qidResolution": "curated-individual-qid-with-substantive-shared-enwiki-source"
+    },
+    {
+      "qid": "Q219936",
+      "titleEn": "Rhea Silvia",
+      "nameKo": "레아 실비아",
+      "nameEn": "Rhea Silvia",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Rhea Silvia",
+      "seedQid": "Q219936",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q837699",
+      "titleEn": "Evander of Pallantium",
+      "nameKo": "에반드로스",
+      "nameEn": "Evander",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Evander of Pallantium",
+      "seedQid": "Q837699",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q633549",
+      "titleEn": "Turnus",
+      "nameKo": "투르누스",
+      "nameEn": "Turnus",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Turnus",
+      "seedQid": "Q633549",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q1137364",
+      "titleEn": "Lavinia",
+      "nameKo": "라비니아",
+      "nameEn": "Lavinia",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Lavinia",
+      "seedQid": "Q1137364",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q779406",
+      "titleEn": "Latinus",
+      "nameKo": "라티누스",
+      "nameEn": "Latinus",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Latinus",
+      "seedQid": "Q779406",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q455503",
+      "titleEn": "Amata",
+      "nameKo": "아마타",
+      "nameEn": "Amata",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "aeneid"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Amata",
+      "seedQid": "Q455503",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q535107",
+      "titleEn": "Camilla (mythology)",
+      "nameKo": "카밀라",
+      "nameEn": "Camilla",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Camilla (mythology)",
+      "seedQid": "Q535107",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q2048018",
+      "titleEn": "Pallas (son of Evander)",
+      "nameKo": "에반드로스의 팔라스",
+      "nameEn": "Pallas of Arcadia",
+      "category": "hero",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "aeneid"
+      ],
+      "mandatory": false,
+      "notes": "Arcadian ally of Aeneas; distinct from the Titan and Athenian Pallas.",
+      "resolvedTitleEn": "Pallas (son of Evander)",
+      "seedQid": "Q2048018",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q905162",
+      "titleEn": "Dido",
+      "nameKo": "디도",
+      "nameEn": "Dido",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "aeneid",
+        "familiar-media"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Dido",
+      "seedQid": "Q905162",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    },
+    {
+      "qid": "Q211953",
+      "titleEn": "Anchises",
+      "nameKo": "안키세스",
+      "nameEn": "Anchises",
+      "category": "mortal",
+      "storyTags": [
+        "famous-myths-and-aeneid",
+        "roman-myth",
+        "aeneid",
+        "trojan-war"
+      ],
+      "mandatory": false,
+      "resolvedTitleEn": "Anchises",
+      "seedQid": "Q211953",
+      "qidResolution": "curated-seed-confirmed-by-enwiki-pageprops"
+    }
+  ]
+}
