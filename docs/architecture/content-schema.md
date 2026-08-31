@@ -28,10 +28,11 @@
 | `imageAsset`, `imageAltKo` | `images/` 아래 bundled image 파일명과 한국어 대체 설명 |
 | `aliases`, `tags` | 검색용 별칭과 `trojan-war`, `odyssey` 등 story tag |
 | `sourceUrl`, `sourceUrls`, `wikidataId` | 인물 사실 확인 source |
-| `imageSourceUrl` | Wikimedia Commons file page |
+| `imageSourceUrl` | Wikimedia Commons file page 또는 AI provider 생성 화면 |
+| `imageSourceType`, `imageGenerator` | `wikimedia`/`generated` 구분과 생성 model 표시 |
 | `imageAttribution` | creator/credit을 포함한 attribution |
-| `imageLicense`, `imageLicenseUrl` | 재배포 license 이름과 link |
-| `imageModification` | 원본에 적용한 resize·WebP 재인코딩 고지 |
+| `imageLicense`, `imageLicenseUrl` | 재배포 license 또는 AI 생성물 이용 조건과 link |
+| `imageModification` | 원본 변환 또는 AI 생성 model·크기 고지 |
 | `imageSha256` | bundle image 무결성 hash |
 
 App decoder는 현재 UI에 필요한 field를 읽고, provenance field는 JSON에 그대로 보존한다.
@@ -51,9 +52,10 @@ App decoder는 현재 UI에 필요한 field를 읽고, provenance field는 JSON�
 - `dayIndex` 집합은 `1...365`와 정확히 같다.
 - 쉬운 설명과 상세 설명은 비어 있지 않으며 같은 문장의 단순 복사가 아니다.
 - 모든 `imageAsset`은 실제 WebP와 연결되고 SHA-256이 manifest와 일치한다.
-- 모든 image는 허용된 재배포 license, attribution, HTTPS source를 갖는다.
+- Wikimedia image는 허용된 재배포 license, attribution, HTTPS source를 갖는다.
+- AI 생성 image는 `sourceType: generated`, provider/model, prompt hash, negative prompt hash, seed, 생성 parameter, HTTPS source·rights link를 갖는다.
 - `image_licenses.json`의 `conversion`은 `tool: "cwebp"`, 정수 `quality`(`0...100`), 정수 `targetWidthPixels`(`1...8192`)를 반드시 갖는다.
-- 모든 figure는 위 conversion metadata로 생성한 사람이 읽을 수 있는 `imageModification` 고지를 갖는다.
+- 모든 figure는 source type에 맞는 사람이 읽을 수 있는 `imageModification` 고지를 갖는다.
 - 한 인물이 여러 전승을 가질 때 단정 대신 “전승에 따라”라고 차이를 설명한다.
 
 `python3 scripts/build_app_content.py`는 위 중간 산출물을 결합하고 길이·중복·source·license·image 계약을 검사한 뒤 canonical catalog를 생성한다.

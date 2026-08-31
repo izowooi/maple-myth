@@ -87,6 +87,22 @@ def image_modification_notice(conversion: dict[str, int | str]) -> str:
     )
 
 
+def generated_image_notice(row: dict[str, Any], identity: str) -> str:
+    generation = row.get("generation")
+    if not isinstance(generation, dict):
+        raise ContentBuildError(f"{identity}: generated image metadata가 object가 아닙니다.")
+    provider = normalized(str(generation.get("provider") or ""))
+    model = normalized(str(generation.get("modelName") or generation.get("model") or ""))
+    width = generation.get("width")
+    height = generation.get("height")
+    if provider != "NovelAI" or generation.get("model") != "nai-diffusion-5-full":
+        raise ContentBuildError(f"{identity}: generated image provider/model이 올바르지 않습니다.")
+    if not isinstance(width, int) or not isinstance(height, int) or width <= 0 or height <= 0:
+        raise ContentBuildError(f"{identity}: generated image 크기가 올바르지 않습니다.")
+    display_name = model if model.casefold().startswith(provider.casefold()) else f"{provider} {model}"
+    return f"{display_name}에서 {width}×{height} WebP로 생성했습니다."
+
+
 def normalized(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
@@ -156,7 +172,7 @@ def build(root: Path) -> Path:
     license_document = load_json(licenses_path)
     licenses = require_list(license_document, "images", licenses_path)
     conversion = require_conversion(license_document, licenses_path)
-    modification_notice = image_modification_notice(conversion)
+    wikimedia_modification_notice = image_modification_notice(conversion)
 
     draft_paths = sorted((content / "drafts").glob("part-*.json"))
     if not draft_paths:
@@ -212,6 +228,9 @@ def build(root: Path) -> Path:
         if not (image_directory / image_asset).is_file():
             raise ContentBuildError(f"{identity}: image file이 없습니다: {image_directory / image_asset}")
 
+        source_type = normalized(str(license_row.get("sourceType") or "wikimedia"))
+        if source_type not in {"wikimedia", "generated"}:
+            raise ContentBuildError(f"{identity}: 지원하지 않는 image sourceType입니다: {source_type}")
         attribution = normalized(str(license_row.get("attribution") or ""))
         license_name = normalized(str(license_row.get("licenseShortName") or ""))
         file_page_url = normalized(str(license_row.get("filePageUrl") or ""))
@@ -219,8 +238,18 @@ def build(root: Path) -> Path:
         file_sha256 = normalized(str(license_row.get("fileSha256") or ""))
         if not attribution or not license_name:
             raise ContentBuildError(f"{identity}: attribution/license가 비어 있습니다.")
-        if not file_page_url.startswith("https://commons.wikimedia.org/"):
-            raise ContentBuildError(f"{identity}: Commons file page URL이 올바르지 않습니다.")
+        if source_type == "wikimedia":
+            if not file_page_url.startswith("https://commons.wikimedia.org/"):
+                raise ContentBuildError(f"{identity}: Commons file page URL이 올바르지 않습니다.")
+            modification_notice = wikimedia_modification_notice
+            generator_name = ""
+        else:
+            if file_page_url != "https://novelai.net/image":
+                raise ContentBuildError(f"{identity}: NovelAI source URL이 올바르지 않습니다.")
+            modification_notice = generated_image_notice(license_row, identity)
+            generator_name = normalized(
+                str((license_row.get("generation") or {}).get("modelName") or "")
+            )
         if not license_url.startswith("https://"):
             raise ContentBuildError(f"{identity}: image license URL이 HTTPS가 아닙니다.")
         if not re.fullmatch(r"[0-9a-f]{64}", file_sha256):
@@ -247,6 +276,8 @@ def build(root: Path) -> Path:
                 "sourceUrls": source_urls,
                 "wikidataId": str(source_row["qid"]),
                 "imageSourceUrl": file_page_url,
+                "imageSourceType": source_type,
+                "imageGenerator": generator_name,
                 "imageAttribution": attribution,
                 "imageLicense": license_name,
                 "imageLicenseUrl": license_url,

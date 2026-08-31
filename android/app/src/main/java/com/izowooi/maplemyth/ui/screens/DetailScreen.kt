@@ -156,7 +156,7 @@ fun DetailScreen(
                 }
                 if (figure.imageLicense.isNotBlank()) {
                     Text(
-                        text = "라이선스: ${figure.imageLicense}",
+                        text = "권리·이용 정보: ${figure.imageLicense}",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
@@ -168,8 +168,8 @@ fun DetailScreen(
                 )
                 Spacer(Modifier.height(7.dp))
                 SourceLink(label = "인물 출처", url = figure.sourceUrl)
-                SourceLink(label = "이미지 원본", url = figure.imageSourceUrl)
-                SourceLink(label = "라이선스 전문", url = figure.imageLicenseUrl)
+                SourceLink(label = "이미지 출처·생성 정보", url = figure.imageSourceUrl)
+                SourceLink(label = "라이선스·이용 조건", url = figure.imageLicenseUrl)
             }
         }
     }

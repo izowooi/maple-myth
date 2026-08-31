@@ -14,7 +14,7 @@ struct MythContentValidatorTests {
 
         #expect(catalog.figures.count == 365)
         #expect(Set(catalog.figures.map { $0.imageAsset }).count == 365)
-        #expect(Set(catalog.figures.map { $0.imageModification }).count == 1)
+        #expect(catalog.figures.allSatisfy { !$0.imageModification.isEmpty })
         #expect(errors.isEmpty)
     }
 

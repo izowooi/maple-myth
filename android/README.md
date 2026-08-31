@@ -50,11 +50,11 @@ JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home" \
 | `imageAltKo` | O | 접근성을 위한 image 대체 설명 |
 | `aliases`, `tags` |  | 검색·분류용 문자열 배열 |
 | `sourceUrl` |  | 본문 참고 자료 URL |
-| `imageSourceUrl` | O | Wikimedia Commons 파일 설명 페이지 URL |
+| `imageSourceUrl` | O | Wikimedia Commons 파일 설명 또는 AI provider 생성 정보 URL |
 | `imageAttribution` | O | 작가·기관 attribution |
-| `imageLicense` | O | Public domain 또는 재사용 license |
-| `imageLicenseUrl` | O | HTTPS license link |
-| `imageModification` | O | resize·WebP 재인코딩 변경 고지 |
+| `imageLicense` | O | Public domain·재사용 license 또는 AI 생성물 이용 조건 |
+| `imageLicenseUrl` | O | HTTPS license/rights link |
+| `imageModification` | O | resize·WebP 재인코딩 또는 AI 생성 model·크기 고지 |
 
 `wikipedia.url`과 `image.{sourceUrl,attribution,license}` nested metadata도 parser가 지원합니다. 이미지 파일명에는 경로를 넣을 수 없으며 WebP, PNG, JPG만 허용합니다.
 

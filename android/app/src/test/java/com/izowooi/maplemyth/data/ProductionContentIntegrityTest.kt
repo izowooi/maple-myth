@@ -31,7 +31,7 @@ class ProductionContentIntegrityTest {
         val errors = MythContentValidator.validate(figures, images)
 
         assertTrue(errors.joinToString("\n"), errors.isEmpty())
-        assertEquals(1, figures.map { it.imageModification }.toSet().size)
+        assertTrue(figures.all { it.imageModification.isNotBlank() })
         val slugs = figures.mapTo(mutableSetOf()) { it.slug.lowercase() }
         assertTrue(
             "필수 대표 인물이 누락됐습니다: ${REQUIRED_CORE_FIGURES - slugs}",

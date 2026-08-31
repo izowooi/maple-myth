@@ -13,7 +13,7 @@
 - [전체 architecture](architecture/overview.md): Android/iOS/shared 경계와 offline 원칙
 - [Content schema](architecture/content-schema.md): 365명 roster, 날짜 배정, image attribution 계약
 - [날짜 매핑 결정](architecture/date-mapping.md): 평년 365일과 윤년 2월 29일 처리
-- [자료 수집과 라이선스](content/sourcing-and-attribution.md): Wikimedia source와 재배포 검증
+- [자료 수집과 이미지 provenance](content/sourcing-and-attribution.md): Wikimedia license와 AI 생성 metadata 검증
 - [콘텐츠 편집 가이드](content/editorial-style.md): 어린이·성인 원고의 문체와 검수 기준
 
 ## Platform

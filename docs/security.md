@@ -21,6 +21,14 @@ Sample file은 실제 identifier/key를 제거한 명시적 template만 허용�
 - FCM token, Firebase Installation ID, APNs token은 log·문서·별도 backend로 전송하지 않는다.
 - Content 읽기와 날짜 선택은 Firebase 장애나 network 상태와 무관하게 동작한다.
 
+## NovelAI image generation
+
+- Persistent token은 ignored `gen-nai/.env.local`의 `PERSISTENT_API_TOKEN`으로만 제공한다.
+- Tool output, prompt plan, progress ledger, image metadata, source manifest와 error log에는 token·Authorization header를 기록하지 않는다.
+- `auth-check`는 account identifier를 출력하지 않고 token validity, model ID, subscription 상태와 Anlas 합계만 출력한다.
+- Generation 전에 `requesting` checkpoint를 원자적으로 기록하고, 결과가 불명확한 request를 자동 retry하지 않는다.
+- 공식 API의 human-action 요구에 따라 figure ID와 일치하는 `--human-action 'GENERATE <id>'`를 요구하고, `canary`/`generate-one` 한 번당 `n_samples=1` request 하나만 허용하며 unattended batch loop를 제공하지 않는다.
+
 ## Commit 전 gate
 
 1. stage 대상 file을 명시적으로 확인한다.

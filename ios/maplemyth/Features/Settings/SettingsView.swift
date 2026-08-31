@@ -63,7 +63,7 @@ struct SettingsView: View {
                 Section("이번 버전") {
                     Label("365명의 인물 · 하루 한 명", systemImage: "calendar")
                     Label("오디오와 팟캐스트 제외", systemImage: "speaker.slash")
-                    Label("Wikimedia 출처와 라이선스 표시", systemImage: "checkmark.seal")
+                    Label("이미지 provenance와 이용 조건 표시", systemImage: "checkmark.seal")
                 }
             }
             .navigationTitle("설정")

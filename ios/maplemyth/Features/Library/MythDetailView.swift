@@ -70,10 +70,10 @@ struct MythDetailView: View {
                     Link("인물 출처", destination: source)
                 }
                 if let imageSource = URL(string: figure.imageSourceUrl) {
-                    Link("이미지 원본", destination: imageSource)
+                    Link("이미지 출처·생성 정보", destination: imageSource)
                 }
                 if let license = URL(string: figure.imageLicenseUrl) {
-                    Link("라이선스 전문", destination: license)
+                    Link("라이선스·이용 조건", destination: license)
                 }
             }
             .font(.subheadline.weight(.semibold))

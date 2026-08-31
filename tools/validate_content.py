@@ -27,6 +27,21 @@ EXPECTED_COUNT = 365
 MAX_WEBP_BYTES = 2_500_000
 MIN_TARGET_WIDTH_PIXELS = 1
 MAX_TARGET_WIDTH_PIXELS = 8_192
+GENERATED_MODEL = "nai-diffusion-5-full"
+GENERATED_MODEL_NAME = "NovelAI Diffusion V5 Full"
+GENERATED_VERSION = "maple-myth-nai-v5-v1"
+GENERATED_STYLE_PRESETS = {
+    "regal_classical",
+    "celestial_symmetry",
+    "graphic_myth",
+    "lyrical_watercolor",
+    "intimate_portrait",
+    "ominous_regal",
+    "epic_warrior",
+    "kinetic_game_cg",
+}
+GENERATED_SOURCE_URL = "https://novelai.net/image"
+GENERATED_RIGHTS_URL = "https://docs.novelai.net/en/faq/"
 ALLOWED_CATEGORIES = {"deity", "hero", "mortal", "monster", "animal", "spirit"}
 FORBIDDEN_INSTANCE_QIDS = {"Q26214208", "Q15623926", "Q4167410", "Q13406463"}
 VALIDATOR_MARKER_BEGIN = "<!-- validator-result:begin -->"
@@ -305,17 +320,19 @@ def validate(shared_dir: Path) -> tuple[list[str], dict[str, Any]]:
 
     license_by_id: dict[str, dict[str, Any]] = {}
     commons_sha1_values: list[str] = []
+    generated_sha256_values: list[str] = []
+    source_type_counts: Counter[str] = Counter()
     total_image_bytes = 0
     for row in image_rows:
         character_id = row.get("characterId")
         if character_id in license_by_id:
             errors.append(f"duplicate image license characterId: {character_id}")
         license_by_id[character_id] = row
-        required_fields = (
+        source_type = row.get("sourceType") or "wikimedia"
+        source_type_counts[source_type] += 1
+        common_required_fields = (
             "asset",
             "fileSha256",
-            "commonsSha1",
-            "fileTitle",
             "filePageUrl",
             "sourceUrl",
             "licenseShortName",
@@ -326,24 +343,90 @@ def validate(shared_dir: Path) -> tuple[list[str], dict[str, Any]]:
             "copyrighted",
             "selectionProvenance",
         )
+        if source_type == "wikimedia":
+            required_fields = (*common_required_fields, "commonsSha1", "fileTitle")
+        elif source_type == "generated":
+            required_fields = (*common_required_fields, "generation")
+        else:
+            errors.append(f"unsupported image sourceType for {character_id}: {source_type!r}")
+            continue
         missing_fields = [field for field in required_fields if not row.get(field)]
         if missing_fields:
             errors.append(f"image license {character_id!r} missing values: {missing_fields}")
             continue
-        if not license_is_accepted(row["licenseShortName"]):
-            errors.append(f"unaccepted image license for {character_id}: {row['licenseShortName']}")
-        if not valid_http_url(row["licenseUrl"]):
-            errors.append(f"invalid license URL for {character_id}")
-        if row["licenseUrlSource"] == "canonical-public-domain-mark-after-commons-extmetadata":
-            if "public domain" not in row["licenseShortName"].casefold():
-                errors.append(f"derived Public Domain Mark used for non-PD file: {character_id}")
-            if row.get("copyrighted", "").casefold() not in {"false", "no"}:
-                errors.append(f"derived Public Domain Mark lacks Copyrighted=False: {character_id}")
-        if not valid_http_url(row["filePageUrl"], {"commons.wikimedia.org"}):
-            errors.append(f"invalid Commons file page URL for {character_id}")
-        if not valid_http_url(row["sourceUrl"], {"upload.wikimedia.org"}):
-            errors.append(f"invalid Commons media source URL for {character_id}")
-        commons_sha1_values.append(row["commonsSha1"])
+        if source_type == "wikimedia":
+            if not license_is_accepted(row["licenseShortName"]):
+                errors.append(f"unaccepted image license for {character_id}: {row['licenseShortName']}")
+            if not valid_http_url(row["licenseUrl"]):
+                errors.append(f"invalid license URL for {character_id}")
+            if row["licenseUrlSource"] == "canonical-public-domain-mark-after-commons-extmetadata":
+                if "public domain" not in row["licenseShortName"].casefold():
+                    errors.append(f"derived Public Domain Mark used for non-PD file: {character_id}")
+                if row.get("copyrighted", "").casefold() not in {"false", "no"}:
+                    errors.append(f"derived Public Domain Mark lacks Copyrighted=False: {character_id}")
+            if not valid_http_url(row["filePageUrl"], {"commons.wikimedia.org"}):
+                errors.append(f"invalid Commons file page URL for {character_id}")
+            if not valid_http_url(row["sourceUrl"], {"upload.wikimedia.org"}):
+                errors.append(f"invalid Commons media source URL for {character_id}")
+            commons_sha1_values.append(row["commonsSha1"])
+        else:
+            generation = row.get("generation")
+            if not isinstance(generation, dict):
+                errors.append(f"generated image metadata must be an object: {character_id}")
+            else:
+                expected_generation = {
+                    "provider": "NovelAI",
+                    "model": GENERATED_MODEL,
+                    "modelName": GENERATED_MODEL_NAME,
+                    "generationVersion": GENERATED_VERSION,
+                    "paramsVersion": 4,
+                    "sampler": "k_euler_ancestral",
+                    "noiseSchedule": "karras",
+                    "width": 1024,
+                    "height": 1024,
+                    "steps": 23,
+                }
+                for field, expected in expected_generation.items():
+                    if generation.get(field) != expected:
+                        errors.append(
+                            f"generated image {character_id} has invalid {field}: "
+                            f"{generation.get(field)!r}"
+                        )
+                for field in ("generatedAt", "promptSha256", "negativePromptSha256"):
+                    if not isinstance(generation.get(field), str) or not generation[field]:
+                        errors.append(f"generated image {character_id} lacks {field}")
+                for field in ("seed", "width", "height", "steps"):
+                    if isinstance(generation.get(field), bool) or not isinstance(generation.get(field), int):
+                        errors.append(f"generated image {character_id} has invalid {field}")
+                if not isinstance(generation.get("seed"), int) or not 1 <= generation["seed"] <= 2_147_483_646:
+                    errors.append(f"generated image {character_id} has out-of-range seed")
+                response_seed = generation.get("responseSeed")
+                if response_seed is not None and response_seed != generation.get("seed"):
+                    errors.append(f"generated image {character_id} response seed disagrees")
+                if generation.get("scale") != 7.0:
+                    errors.append(f"generated image {character_id} has invalid scale")
+                if generation.get("stylePreset") not in GENERATED_STYLE_PRESETS:
+                    errors.append(f"generated image {character_id} has invalid stylePreset")
+                source_indexes = generation.get("sourcePromptIndexes")
+                if (
+                    not isinstance(source_indexes, list)
+                    or not source_indexes
+                    or any(
+                        isinstance(index, bool) or not isinstance(index, int) or not 1 <= index <= 10
+                        for index in source_indexes
+                    )
+                ):
+                    errors.append(f"generated image {character_id} has invalid sourcePromptIndexes")
+                for field in ("promptSha256", "negativePromptSha256"):
+                    if not re.fullmatch(r"[0-9a-f]{64}", str(generation.get(field) or "")):
+                        errors.append(f"generated image {character_id} has invalid {field}")
+            if row.get("filePageUrl") != GENERATED_SOURCE_URL or row.get("sourceUrl") != GENERATED_SOURCE_URL:
+                errors.append(f"generated image {character_id} has invalid NovelAI source URL")
+            if row.get("licenseUrl") != GENERATED_RIGHTS_URL:
+                errors.append(f"generated image {character_id} has invalid rights URL")
+            if row.get("licenseUrlSource") != "novelai-official-faq":
+                errors.append(f"generated image {character_id} has invalid rights source")
+            generated_sha256_values.append(row["fileSha256"])
         image_path = images_dir / row["asset"]
         if not image_path.is_file():
             errors.append(f"missing image asset for {character_id}: {image_path}")
@@ -372,6 +455,12 @@ def validate(shared_dir: Path) -> tuple[list[str], dict[str, Any]]:
                 errors.append(
                     f"duplicate image fallback is not marked related artwork: {row.get('characterId')}"
                 )
+    duplicate_generated_sha256 = duplicate_values(generated_sha256_values)
+    if duplicate_generated_sha256:
+        errors.append(
+            "generated images must have unique file SHA-256 values: "
+            f"{duplicate_generated_sha256[:10]}"
+        )
     if set(license_by_id) != set(ids):
         errors.append(
             "image license ids do not exactly match roster ids "
@@ -401,6 +490,7 @@ def validate(shared_dir: Path) -> tuple[list[str], dict[str, Any]]:
         "duplicateImageFallbacks": sum(
             1 for row in image_rows if row.get("duplicateImageFallback")
         ),
+        "imageSourceTypeCounts": dict(sorted(source_type_counts.items())),
         "licenseCounts": dict(sorted(Counter(row.get("licenseShortName") for row in image_rows).items())),
     }
     return errors, statistics
@@ -432,6 +522,12 @@ def append_report(report_path: Path, errors: list[str], statistics: dict[str, An
                 f"- Verified image bytes: **{statistics['totalImageBytes']:,}** ({statistics['totalImageMiB']:.2f} MiB)",
                 f"- Related-artwork fallbacks: **{statistics['relatedArtworkFallbacks']}**",
                 f"- Explicit duplicate-scene fallbacks: **{statistics['duplicateImageFallbacks']}**",
+                "- Image source types: **"
+                + ", ".join(
+                    f"{key}={value}"
+                    for key, value in statistics["imageSourceTypeCounts"].items()
+                )
+                + "**",
             ]
         )
     if errors:

@@ -8,6 +8,7 @@
 - 필수 Trojan War, Odyssey, 주요 deity/hero roster
 - 두 설명 non-empty와 적정 길이
 - image file, license, attribution, source link 완전성
+- Wikimedia/AI-generated source type별 license 또는 generation metadata·SHA-256 완전성
 - audio/CDN URL 부재
 
 ```bash
@@ -36,6 +37,7 @@ python3 tools/validate_content.py --write-report
 - light/dark mode, Dynamic Type 또는 font 3단계 확인
 - 긴 상세 설명과 긴 한글 이름에서 clipping 확인
 - image가 다양한 비율이어도 crop의 핵심 피사체가 유지되는지 확인
+- AI-generated image의 named figure, 대표 상징, 장면 적합성, text/watermark 부재를 시각 확인
 - VoiceOver/TalkBack label과 touch target 확인
 
 ## 최근 통합 검증
@@ -52,3 +54,13 @@ python3 tools/validate_content.py --write-report
 - iOS UI journey: 주요 journey 단일 test 1 PASS, 0 FAIL
 - iOS physical device: Xcode 26.6의 iOS 26.5 platform component 복구 후 iOS 26.6.1 iPhone 15 Plus에서 Debug build·sign·install·launch PASS. App의 `MinimumOSVersion`은 26.4
 - 제한: Android AVD가 없어 Compose journey는 device에서 실행하지 못했다.
+
+2026-09-01 NovelAI V5 canary 결과:
+
+- Token/model probe: persistent token과 `nai-diffusion-5-full` 사용 가능, account identifier 미출력
+- Prompt plan: 365개 unique visual brief·positive/negative prompt·deterministic seed PASS
+- Tool unit test: 11개 PASS; `n_samples=1`, exact human-action, params v4, Karras, WebP decode·request reconcile·promotion preflight 계약 확인
+- Zeus canary: 1024×1024 WebP, seed 일치, SHA-256·metadata PASS, 26 Anlas 차감
+- Content builder/validator: generated 1 + Wikimedia 364 mixed provenance PASS
+- Android: unit test·instrumentation compile·debug/release APK·lint PASS, APK image 365개와 Zeus SHA 일치
+- iOS: generic Simulator build와 iOS 26.4.1 전체 scheme test 19 executions/0 failures PASS, app image 365개와 Zeus SHA 일치

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generationVersion": "maple-myth-nai-v5-v1",
+  "createdAt": "2026-08-31T23:22:02Z",
+  "updatedAt": "2026-08-31T23:22:28Z",
+  "requests": {
+    "zeus": {
+      "id": "zeus",
+      "dayIndex": 1,
+      "kind": "canary",
+      "status": "promoted",
+      "requestedAt": "2026-08-31T23:22:03Z",
+      "model": "nai-diffusion-5-full",
+      "seed": 130156732,
+      "promptSha256": "bb7004ecb8b72d5ea085c6b14e87cd0400a02f24264f41f9bcf25d0e33f4960c",
+      "negativePromptSha256": "104f1f520f74ba30027af89a48161282d01ca72b4849326c5f202cde9bed0c16",
+      "anlasBefore": 6937,
+      "completedAt": "2026-08-31T23:22:06Z",
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "responseSeed": 130156732,
+      "output": "gen-nai/canary/zeus.webp",
+      "outputSha256": "baba34f8ba850a786b9ad35865d9ce216c958102f52687c92e1f8f106b5d7b1f",
+      "outputBytes": 1413834,
+      "anlasAfter": 6911,
+      "anlasSpent": 26,
+      "promotedAt": "2026-08-31T23:22:28Z",
+      "installedAsset": "shared/app-assets/images/zeus.webp",
+      "installedSha256": "baba34f8ba850a786b9ad35865d9ce216c958102f52687c92e1f8f106b5d7b1f"
+    }
+  }
+}

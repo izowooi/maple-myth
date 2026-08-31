@@ -27,8 +27,8 @@ final class maplemythUITests: XCTestCase {
         todayDetail.tap()
         XCTAssertTrue(app.staticTexts["출처와 이미지"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.buttons["인물 출처"].waitForExistence(timeout: 5))
-        XCTAssertTrue(app.buttons["이미지 원본"].waitForExistence(timeout: 5))
-        XCTAssertTrue(app.buttons["라이선스 전문"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["이미지 출처·생성 정보"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["라이선스·이용 조건"].waitForExistence(timeout: 5))
         app.navigationBars.buttons.element(boundBy: 0).tap()
 
         let settings = app.buttons["today.settings"]

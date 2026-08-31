@@ -63,17 +63,30 @@ Only official Wikidata, English/Korean Wikipedia, and Wikimedia Commons APIs wer
 
 The validator result is appended by `tools/validate_content.py --write-report`.
 
+## NovelAI V5 migration
+
+- Prompt/visual brief plan: **365 / 365 complete**
+- Model: **NovelAI Diffusion V5 Full** (`nai-diffusion-5-full`)
+- Canary: **Zeus**, 1024×1024 WebP, seed/response seed/hash verified
+- Canary cost: **26 Anlas** (`6937 → 6911`)
+- Integrated assets: **1 generated / 364 Wikimedia / 0 failed / 364 pending**
+- Current balance projection at the observed cost: **265 more affordable / at least 99 pending after balance**
+- Android debug/release build and iOS simulator build/test include the generated Zeus asset with matching SHA-256.
+
+The official image API requires generation requests to be initiated by human action and prohibits excessive-load automation. The repository tool therefore sends exactly one image request per explicit `canary` or `generate-one` invocation and does not implement an unattended 365-request loop.
+
 <!-- validator-result:begin -->
 
 ## Validator
 
 - Result: **PASS**
-- Checked at: `2026-08-23T08:22:42Z`
+- Checked at: `2026-08-31T23:39:59Z`
 - Roster/day/image rows: **365 / 365 / 365**
 - Unique QIDs: **365**
-- Verified image bytes: **54,185,540** (51.68 MiB)
+- Verified image bytes: **55,446,154** (52.88 MiB)
 - Related-artwork fallbacks: **14**
 - Explicit duplicate-scene fallbacks: **11**
+- Image source types: **generated=1, wikimedia=364**
 - All count, identity, required-roster, story-tag, WebP, source, attribution, and license checks passed.
 
 <!-- validator-result:end -->

@@ -34,3 +34,5 @@ __pycache__/
 *.py[cod]
 tools/.cache/
 *.log
+gen-nai/canary/*.webp
+gen-nai/generated/*.webp

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "generationVersion": "maple-myth-nai-v5-v1",
+  "id": "zeus",
+  "dayIndex": 1,
+  "asset": "zeus.webp",
+  "model": "nai-diffusion-5-full",
+  "prompt": "rating:general, mature bearded man with commanding athletic stature, Zeus, king of the Olympian gods, Greek and Roman mythology, white Greek himation, gold laurel crown, forked thunderbolt, golden eagle, oak-leaf scepter, raising a thunderbolt while the eagle settles beside his throne, storm-lit summit of Mount Olympus above layered clouds, primary subject centered in the middle 70 percent safe zone, electric blue, cloud white, antique gold, charcoal, sovereign and tempestuous, celestial atmosphere, symmetrical composition, reflection, bloom, glowing light, floating fabric, mythological illustration, masterpiece, best quality, very aesthetic, absurdres, no text",
+  "negativePrompt": "worst quality, low quality, lowres, blurry, jpeg artifacts, artistic error, text, letters, logo, watermark, signature, UI, border, frame, cropped face, out of frame, duplicate, cloned face, multiple views, character sheet, modern clothing, firearm, car, electric appliance, nsfw, suggestive, nudity, bad anatomy, bad hands, malformed hands, extra fingers, missing fingers, fused fingers, extra arms, extra legs, disconnected limbs, bad proportions, cross-eyed",
+  "stylePreset": "celestial_symmetry",
+  "sourcePromptIndexes": [
+    2
+  ],
+  "seed": 130156732,
+  "responseSeed": 130156732,
+  "parameters": {
+    "width": 1024,
+    "height": 1024,
+    "steps": 23,
+    "scale": 7.0,
+    "sampler": "k_euler_ancestral",
+    "noiseSchedule": "karras",
+    "paramsVersion": 4,
+    "nSamples": 1,
+    "imageFormat": "webp"
+  },
+  "generatedAt": "2026-08-31T23:22:06Z",
+  "outputSha256": "baba34f8ba850a786b9ad35865d9ce216c958102f52687c92e1f8f106b5d7b1f",
+  "outputBytes": 1413834,
+  "anlasBefore": 6937,
+  "anlasAfter": 6911,
+  "anlasSpent": 26
+}
