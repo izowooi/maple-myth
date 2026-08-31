@@ -28,6 +28,8 @@ Sample file은 실제 identifier/key를 제거한 명시적 template만 허용�
 - `auth-check`는 account identifier를 출력하지 않고 token validity, model ID, subscription 상태와 Anlas 합계만 출력한다.
 - Generation 전에 `requesting` checkpoint를 원자적으로 기록하고, 결과가 불명확한 request를 자동 retry하지 않는다.
 - 공식 API의 human-action 요구에 따라 figure ID와 일치하는 `--human-action 'GENERATE <id>'`를 요구하고, `canary`/`generate-one` 한 번당 `n_samples=1` request 하나만 허용하며 unattended batch loop를 제공하지 않는다.
+- Local queue UI는 numeric loopback `127.0.0.1`에만 bind하고 exact loopback Host, process-local CSRF token, no-store/CSP header, exact next-ID allowlist와 nonblocking thread/OS file lock을 적용한다.
+- UI는 API/auth exception 원문, request header와 token을 HTML 또는 access log에 노출하지 않으며, generated preview를 promote하기 전에는 다음 generation을 차단한다. Corrupt request record와 stale generated file은 fail-closed 처리한다.
 
 ## Commit 전 gate
 

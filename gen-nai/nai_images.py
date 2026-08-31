@@ -5,6 +5,8 @@ from __future__ import annotations
 
 import argparse
 import base64
+import contextlib
+import fcntl
 import hashlib
 import io
 import json
@@ -201,6 +203,10 @@ class NaiToolError(RuntimeError):
     pass
 
 
+class OperationBusyError(NaiToolError):
+    pass
+
+
 def repository_root() -> Path:
     return Path(__file__).resolve().parents[1]
 
@@ -244,6 +250,28 @@ def atomic_write_json(path: Path, value: Any) -> None:
         handle.write("\n")
         temporary = Path(handle.name)
     os.replace(temporary, path)
+
+
+@contextlib.contextmanager
+def operation_file_lock(root: Path):
+    lock_path = root.resolve() / "gen-nai" / ".queue-operation.lock"
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    flags = os.O_RDWR | os.O_CREAT
+    if hasattr(os, "O_NOFOLLOW"):
+        flags |= os.O_NOFOLLOW
+    descriptor = os.open(lock_path, flags, 0o600)
+    handle = os.fdopen(descriptor, "a+")
+    try:
+        try:
+            fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError as error:
+            raise OperationBusyError("Another NovelAI queue operation is already running") from error
+        yield
+    finally:
+        try:
+            fcntl.flock(handle.fileno(), fcntl.LOCK_UN)
+        finally:
+            handle.close()
 
 
 def load_token(env_path: Path) -> str:
@@ -731,6 +759,11 @@ def generation_sidecar(
 
 def generate_one(root: Path, identity: str, kind: str, human_action: str) -> Path:
     validate_human_action(identity, human_action)
+    with operation_file_lock(root):
+        return _generate_one_locked(root, identity, kind)
+
+
+def _generate_one_locked(root: Path, identity: str, kind: str) -> Path:
     plan = load_plan(root)
     entry = next((row for row in plan["entries"] if row.get("id") == identity), None)
     if entry is None:
@@ -846,6 +879,11 @@ def atomic_write_bytes(path: Path, content: bytes) -> None:
 
 
 def reconcile_one(root: Path, identity: str) -> Path:
+    with operation_file_lock(root):
+        return _reconcile_one_locked(root, identity)
+
+
+def _reconcile_one_locked(root: Path, identity: str) -> Path:
     plan = load_plan(root)
     entry = next((row for row in plan["entries"] if row.get("id") == identity), None)
     if entry is None:
@@ -908,6 +946,11 @@ def reconcile_one(root: Path, identity: str) -> Path:
 
 
 def promote_one(root: Path, identity: str, source_kind: str) -> Path:
+    with operation_file_lock(root):
+        return _promote_one_locked(root, identity, source_kind)
+
+
+def _promote_one_locked(root: Path, identity: str, source_kind: str) -> Path:
     plan = load_plan(root)
     entry = next((row for row in plan["entries"] if row.get("id") == identity), None)
     if entry is None:

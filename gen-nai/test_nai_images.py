@@ -104,6 +104,14 @@ class NaiImagesTests(unittest.TestCase):
         with self.assertRaises(nai_images.NaiToolError):
             nai_images.validate_human_action("zeus", "GENERATE ALL")
 
+    def test_operation_file_lock_blocks_a_second_process_scope(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            with nai_images.operation_file_lock(root):
+                with self.assertRaises(nai_images.OperationBusyError):
+                    with nai_images.operation_file_lock(root):
+                        self.fail("second lock unexpectedly succeeded")
+
     def test_post_balance_failure_preserves_generated_result_and_sidecar(self) -> None:
         entry = {
             "id": "zeus",

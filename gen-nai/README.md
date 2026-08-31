@@ -18,6 +18,16 @@ python3 gen-nai/nai_images.py report
 
 프로세스가 generation response를 받은 직후 중단되어 ledger가 `requesting`/`failed`인데 WebP가 남은 경우 `reconcile-one`으로 hash·dimensions·frozen plan을 검사해 `generated` 상태와 sidecar를 복구한다. Artifact가 없으면 중복 과금 위험 때문에 자동 retry하지 않는다.
 
+## Local queue UI
+
+각 NovelAI request를 실제 사람의 button click으로 시작하려면 localhost queue를 사용한다. `--port 0`은 사용 가능한 random port를 고르고 terminal에 URL을 출력한다.
+
+```bash
+python3 gen-nai/nai_queue_server.py --port 0
+```
+
+UI는 `127.0.0.1`에만 bind되고 exact `127.0.0.1:<port>` Host, process-local CSRF token, thread lock과 root별 OS file lock을 검증한다. `Generate exactly one` click 한 번은 현재 next ID의 `n_samples=1` request 하나만 보낸다. 결과 preview를 확인한 뒤 `Promote`를 눌러 builder와 validator까지 통과해야 다음 ID의 Generate button이 활성화된다. Failed/requesting/promotion_failed 상태는 자동으로 건너뛰거나 retry하지 않는다.
+
 생성 전 `gen-nai/briefs/part-*.json` 365개 visual brief가 모두 있어야 한다. `plan`은 model·parameter·prompt·negative prompt·seed를 `gen-nai/prompts.json`에 동결한다. Charged 결과에는 자동 retry를 하지 않으며, 요청 전 `requesting` 상태를 `gen-nai/progress.json`에 원자적으로 기록한다.
 
 기본 생성 설정은 앱 hero crop에 맞춘 `1024×1024`, 23 steps, guidance 7, `k_euler_ancestral`, `karras`, WebP다. V5 standard quality tag와 사용자가 제공한 10개 prompt의 안전한 medium·composition·lighting 요소만 사용한다. 제공 prompt에 artist tag는 없으므로 artist 이름을 임의로 추가하지 않는다.

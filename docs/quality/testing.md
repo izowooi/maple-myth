@@ -59,7 +59,8 @@ python3 tools/validate_content.py --write-report
 
 - Token/model probe: persistent token과 `nai-diffusion-5-full` 사용 가능, account identifier 미출력
 - Prompt plan: 365개 unique visual brief·positive/negative prompt·deterministic seed PASS
-- Tool unit test: 11개 PASS; `n_samples=1`, exact human-action, params v4, Karras, WebP decode·request reconcile·promotion preflight 계약 확인
+- Tool/queue unit test: 24개 PASS; `n_samples=1`, exact human-action, params v4, Karras, WebP decode·request reconcile·promotion preflight, CSRF·Host·next-ID·path traversal·thread/process parallel request 차단 확인
+- Local queue smoke: pending 364, next `hera`, Zeus image route SHA 일치, sensitive HTML 0건 PASS
 - Zeus canary: 1024×1024 WebP, seed 일치, SHA-256·metadata PASS, 26 Anlas 차감
 - Content builder/validator: generated 1 + Wikimedia 364 mixed provenance PASS
 - Android: unit test·instrumentation compile·debug/release APK·lint PASS, APK image 365개와 Zeus SHA 일치
