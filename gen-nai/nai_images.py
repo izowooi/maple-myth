@@ -1181,7 +1181,7 @@ def command_report(root: Path) -> None:
     report = {
         "schemaVersion": 1,
         "generationVersion": GENERATION_VERSION,
-        "updatedAt": utc_now(),
+        "updatedAt": progress.get("updatedAt") or plan.get("createdAt") or utc_now(),
         "planned": len(plan["entries"]),
         "generated": len(generated),
         "promoted": len(promoted),
