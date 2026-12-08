@@ -1,6 +1,7 @@
 # Repository AGENTS.md
 
-이 문서는 오늘의 신화 repository 전체에 적용되는 작업 지침이다.
+이 문서는 오늘의 신화 repository 전체에 적용되는 작업 지침이다(Layer 2).
+상위 지침은 `../AGENTS.md`(L1, `/Users/izowooi/git/AGENTS.md`)를 따르고, 하위 폴더에 `AGENTS.md`가 있으면 그 지침을 우선한다.
 
 ## 저장소 목적
 
